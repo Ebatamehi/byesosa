@@ -3,23 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>byesosa — on your feed 01.01.27</title>
+<title>byesosa — still in the edit · 01.01.27</title>
 <meta name="description" content="The work of Esosa, Lagos-based art director: brands, design, motion and AI film. Built in public from 01.01.27.">
 <link rel="canonical" href="https://www.byesosa.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="byesosa">
 <meta property="og:url" content="https://www.byesosa.com/">
-<meta property="og:title" content="byesosa — on your feed 01.01.27">
+<meta property="og:title" content="byesosa — still in the edit · 01.01.27">
 <meta property="og:description" content="The work of Esosa: brands, design, motion and AI film. Built in public from 01.01.27.">
 <meta property="og:image" content="https://www.byesosa.com/og.jpg">
 <meta property="og:image:secure_url" content="https://www.byesosa.com/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="byesosa handwritten signature. On your feed 01.01.27">
+<meta property="og:image:alt" content="byesosa handwritten signature. Still in the edit, 01.01.27">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@by_esosa">
-<meta name="twitter:title" content="byesosa — on your feed 01.01.27">
+<meta name="twitter:title" content="byesosa — still in the edit · 01.01.27">
 <meta name="twitter:description" content="The work of Esosa: brands, design, motion and AI film. Built in public from 01.01.27.">
 <meta name="twitter:image" content="https://www.byesosa.com/og.jpg">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -77,7 +77,7 @@
     <div class="role" id="role" aria-live="off">Made</div>
     <canvas id="sig" width="994" height="533" role="img" aria-label="byesosa, handwritten signature"></canvas>
     <div class="release">
-      <span class="where fade">On your feed</span>
+      <span class="where fade">Still in the edit</span>
       <span class="date fade d2">01.01.27</span>
       <span class="count fade d3" id="count"></span>
     </div>
@@ -148,7 +148,7 @@
   // countdown to 1 Jan 2027, Lagos time
   const target=new Date('2027-01-01T00:00:00+01:00').getTime(),pad=n=>String(n).padStart(2,'0');
   function tick(){const s=Math.max(0,Math.floor((target-Date.now())/1000));
-    if(!s){$('count').textContent='NOW SHOWING';document.querySelector('.where').textContent='Out now';return}
+    if(!s){$('count').textContent='NOW SHOWING';document.querySelector('.where').textContent='Final cut';return}
     $('count').textContent=Math.floor(s/86400)+' DAYS  '+pad(Math.floor(s%86400/3600))+':'+pad(Math.floor(s%3600/60))+':'+pad(s%60)}
   tick();setInterval(tick,1000);
 })();
