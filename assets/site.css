@@ -4,4 +4,4 @@
 .deck{display:grid;gap:24px}.deck .jrow{margin:0}.deck-name{font:900 clamp(40px,7vw,104px)/.85 var(--display);text-transform:uppercase;margin:0}.deck .slate-credits{margin:0}
 #flash .r,#flash .by{display:block;width:100%;text-align:center}
 @media (width<=767px){.screen{aspect-ratio:auto;height:calc(76px + 56.25vw + 150px);min-height:0}.screen .slide{inset:auto;top:76px;left:0;right:0;aspect-ratio:16/9}.screen .slide .media img,.screen .slide .media video{object-fit:contain}.screen-shade{display:none}.screen-title{bottom:64px}.badge.screen-badge{top:calc(76px + 56.25vw - 38px)}}
-.np-gallery{display:grid;gap:4px}
+.case-gallery{display:grid;gap:4px}
