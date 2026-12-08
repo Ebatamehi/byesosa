@@ -5,3 +5,4 @@
 #flash .r,#flash .by{display:block;width:100%;text-align:center}
 @media (width<=767px){.screen{aspect-ratio:auto;height:calc(76px + 56.25vw + 150px);min-height:0}.screen .slide{inset:auto;top:76px;left:0;right:0;aspect-ratio:16/9}.screen .slide .media img,.screen .slide .media video{object-fit:contain}.screen-shade{display:none}.screen-title{bottom:64px}.badge.screen-badge{top:calc(76px + 56.25vw - 38px)}}
 .case-gallery{display:grid;gap:4px}
+@media (width<=767px){.screen{height:calc(76px + 56.25vw + 196px)}.screen-title{top:calc(76px + 56.25vw + 18px);bottom:auto;left:var(--margin)}.screen-sig{width:44vw!important}.badge.screen-badge{top:calc(76px + 56.25vw + 22px);right:var(--margin);width:72px}.screen-ctl{bottom:22px}}
