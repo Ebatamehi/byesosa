@@ -1,0 +1,203 @@
+{
+ "slug": "nowpost",
+ "order": 4,
+ "featured": true,
+ "title": "NowPost",
+ "subtitle": "",
+ "type": "Freelance brand identity",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#FFD400",
+  "ink": "#111111",
+  "ac": "#111111"
+ },
+ "tags": [
+  "Identity",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "NowPost"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "nowpost",
+  "r": 0.8,
+  "sm": false,
+  "alt": "NowPost"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "nowpost",
+     "r": 0.8,
+     "sm": false,
+     "alt": "NowPost"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.15",
+     "max": "84svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "nowpost-dee1",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "NowPost"
+      },
+      {
+       "type": "video",
+       "key": "nowpost-dee2",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "NowPost"
+      },
+      {
+       "type": "video",
+       "key": "nowpost-dee3",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "NowPost"
+      },
+      {
+       "type": "video",
+       "key": "nowpost-logo-reel",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "NowPost"
+      }
+     ]
+    },
+    {
+     "targets": "99",
+     "tm": "1.4",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "nowpost-logo",
+       "r": 1.0,
+       "sm": false,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-fbcover",
+       "r": 2.2792,
+       "w": 1600,
+       "h": 702,
+       "alt": "NowPost"
+      }
+     ]
+    },
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "nowpost-golden",
+       "r": 0.75,
+       "w": 1086,
+       "h": 1448,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-stationery",
+       "r": 0.75,
+       "w": 1086,
+       "h": 1448,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-package",
+       "r": 0.75,
+       "w": 1086,
+       "h": 1448,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-newmonth",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "NowPost"
+      }
+     ]
+    },
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "nowpost-faq1",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-faq2",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "NowPost"
+      },
+      {
+       "type": "image",
+       "key": "nowpost-faq3",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "NowPost"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "slug": "decks",
+ "order": 11,
+ "featured": true,
+ "title": "Decks",
+ "subtitle": "",
+ "type": "",
+ "label": "",
+ "note": "Strategy by the agency team.",
+ "skin": {
+  "bg": "#1f3d2e",
+  "ink": "#f2e8d5",
+  "ac": "#c9a24b"
+ },
+ "tags": [
+  "Decks"
+ ],
+ "credits": [],
+ "cover": {
+  "type": "video",
+  "key": "deck-culture",
+  "r": 1.7778,
+  "sm": false,
+  "alt": "Culture as a Growth Strategy"
+ },
+ "intro": [],
+ "hero": [],
+ "sections": [
+  {
+   "id": "culture",
+   "kicker": "2026",
+   "heading": "Culture as a Growth Strategy",
+   "body": [],
+   "credits": [
+    [
+     "Brand",
+     "LEAP by Digiengage"
+    ],
+    [
+     "Role",
+     "Deck design & illustration"
+    ]
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "deck-culture",
+       "r": 1.7778,
+       "sm": false,
+       "alt": "Culture as a Growth Strategy"
+      }
+     ]
+    },
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "60svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "deck-culture-1",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Culture as a Growth Strategy"
+      },
+      {
+       "type": "image",
+       "key": "deck-culture-6",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Culture as a Growth Strategy"
+      },
+      {
+       "type": "image",
+       "key": "deck-culture-17",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Culture as a Growth Strategy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "otherside",
+   "kicker": "2026",
+   "heading": "The Other Side of the Bridge",
+   "body": [],
+   "credits": [
+    [
+     "Agency",
+     "Digiengage"
+    ],
+    [
+     "Role",
+     "Deck design"
+    ]
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "deck-otherside",
+       "r": 1.7778,
+       "sm": false,
+       "alt": "The Other Side of the Bridge"
+      }
+     ]
+    },
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "60svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "deck-otherside-1",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "The Other Side of the Bridge"
+      },
+      {
+       "type": "image",
+       "key": "deck-otherside-6",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "The Other Side of the Bridge"
+      },
+      {
+       "type": "image",
+       "key": "deck-otherside-21",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "The Other Side of the Bridge"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "walter",
+   "kicker": "2026",
+   "heading": "Waltersmith @ 30",
+   "body": [],
+   "credits": [
+    [
+     "Agency",
+     "Bluebird Communications"
+    ],
+    [
+     "Role",
+     "Deck design"
+    ]
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "deck-walter",
+       "r": 1.7778,
+       "sm": false,
+       "alt": "Waltersmith @ 30"
+      }
+     ]
+    },
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "60svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "deck-walter-19",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Waltersmith @ 30"
+      },
+      {
+       "type": "image",
+       "key": "deck-walter-44",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Waltersmith @ 30"
+      },
+      {
+       "type": "image",
+       "key": "deck-walter-52",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Waltersmith @ 30"
+      },
+      {
+       "type": "image",
+       "key": "deck-walter-168",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "Waltersmith @ 30"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

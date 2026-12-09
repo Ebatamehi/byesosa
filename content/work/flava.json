@@ -1,0 +1,100 @@
+{
+ "slug": "flava",
+ "order": 9,
+ "featured": false,
+ "title": "Flava by Yinda",
+ "subtitle": "",
+ "type": "Freelance identity · In progress",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#5A3A22",
+  "ink": "#F2E8D5",
+  "ac": "#C2603D"
+ },
+ "tags": [
+  "Identity"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "Flava by Yinda"
+  ]
+ ],
+ "cover": {
+  "type": "image",
+  "key": "flava",
+  "r": 0.75,
+  "w": 1086,
+  "h": 1448,
+  "alt": "Flava by Yinda"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "image",
+     "key": "flava",
+     "r": 0.75,
+     "w": 1086,
+     "h": 1448,
+     "alt": "Flava by Yinda"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "flava-b",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-logo",
+       "r": 1.0,
+       "w": 1080,
+       "h": 1080,
+       "alt": "Flava by Yinda"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

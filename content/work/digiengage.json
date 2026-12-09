@@ -1,0 +1,114 @@
+{
+ "slug": "digiengage",
+ "order": 8,
+ "featured": true,
+ "title": "Digiengage",
+ "subtitle": "",
+ "type": "Agency rebrand",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#13235B",
+  "ink": "#FFF4DC",
+  "ac": "#FFCE1F"
+ },
+ "tags": [
+  "Identity",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "Digiengage"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "digiengage-launch",
+  "r": 1.7778,
+  "sm": true,
+  "alt": "Digiengage"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "digiengage-launch",
+     "r": 1.7778,
+     "sm": true,
+     "alt": "Digiengage"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "dibrief",
+       "r": 1.7778,
+       "sm": true,
+       "alt": "Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "digiengage",
+       "r": 1.3805,
+       "w": 809,
+       "h": 586,
+       "alt": "Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "digi-kh1",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "digi-kh2",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Digiengage"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

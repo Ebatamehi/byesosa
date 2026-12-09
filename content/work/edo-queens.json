@@ -1,0 +1,76 @@
+{
+ "slug": "edo-queens",
+ "order": 10,
+ "featured": false,
+ "title": "Edo Queens FC",
+ "subtitle": "",
+ "type": "Self-initiated concept",
+ "label": "Self-initiated concept · not affiliated with the club",
+ "note": "",
+ "skin": {
+  "bg": "#7A1417",
+  "ink": "#F4E6D0",
+  "ac": "#D6A531"
+ },
+ "tags": [
+  "Identity",
+  "Campaign",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "Edo Queens FC"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "edo",
+  "r": 0.8,
+  "sm": false,
+  "alt": "Edo Queens FC"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "edo",
+     "r": 0.8,
+     "sm": false,
+     "alt": "Edo Queens FC"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

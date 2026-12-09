@@ -1,0 +1,173 @@
+{
+ "slug": "gino-pop-up",
+ "order": 2,
+ "featured": true,
+ "title": "Gino",
+ "subtitle": "Pop-Up Party",
+ "type": "Agency campaign · five cities",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#0B5A34",
+  "ink": "#F7EBDD",
+  "ac": "#F6B48F"
+ },
+ "tags": [
+  "Campaign",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "Gino"
+  ],
+  [
+   "Client",
+   "GBFoods"
+  ],
+  [
+   "Agency",
+   "Digiengage"
+  ],
+  [
+   "Role",
+   "Art Direction, Design & Motion"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "gino-popup",
+  "r": 0.5625,
+  "sm": false,
+  "alt": "Gino — Pop-Up Party"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "gino-popup",
+     "r": 0.5625,
+     "sm": false,
+     "alt": "Gino — Pop-Up Party"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-popup-lagos",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-abuja",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-enugu",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-jos",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-ph",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-wide",
+       "r": 4.0,
+       "w": 1600,
+       "h": 400,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "video",
+       "key": "gino-spice",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "Gino — Pop-Up Party"
+      }
+     ]
+    },
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-nospice",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-nospice-2",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

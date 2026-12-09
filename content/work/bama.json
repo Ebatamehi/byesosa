@@ -1,0 +1,146 @@
+{
+ "slug": "bama",
+ "order": 5,
+ "featured": true,
+ "title": "BAMA",
+ "subtitle": "",
+ "type": "Agency campaigns",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#1C3FA3",
+  "ink": "#FFF6E8",
+  "ac": "#F59BC0"
+ },
+ "tags": [
+  "Campaign",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "BAMA"
+  ],
+  [
+   "Client",
+   "GBFoods"
+  ],
+  [
+   "Agency",
+   "Digiengage"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "bama",
+  "r": 1.7778,
+  "sm": true,
+  "alt": "BAMA"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "bama",
+     "r": 1.7778,
+     "sm": true,
+     "alt": "BAMA"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "bama-aol",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "BAMA"
+      },
+      {
+       "type": "image",
+       "key": "bama-unitecol",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "BAMA"
+      },
+      {
+       "type": "image",
+       "key": "bama-shawarma",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "BAMA"
+      },
+      {
+       "type": "image",
+       "key": "bama-tbp",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "BAMA"
+      },
+      {
+       "type": "video",
+       "key": "bama-pink",
+       "r": 1.7778,
+       "sm": true,
+       "alt": "BAMA"
+      },
+      {
+       "type": "image",
+       "key": "bama-aol-art",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "BAMA"
+      },
+      {
+       "type": "image",
+       "key": "bama-wall",
+       "r": 1.3672,
+       "w": 1400,
+       "h": 1024,
+       "alt": "BAMA"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

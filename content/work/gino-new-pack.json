@@ -1,0 +1,114 @@
+{
+ "slug": "gino-new-pack",
+ "order": 3,
+ "featured": false,
+ "title": "Gino",
+ "subtitle": "New Pack",
+ "type": "Agency campaign · new pack and fortification",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#B3141B",
+  "ink": "#FFF4E2",
+  "ac": "#F6B48F"
+ },
+ "tags": [
+  "Campaign",
+  "Motion"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "Gino"
+  ],
+  [
+   "Client",
+   "GBFoods"
+  ],
+  [
+   "Agency",
+   "Digiengage"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "gino-newpack",
+  "r": 0.75,
+  "sm": false,
+  "alt": "Gino — New Pack"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "gino-newpack",
+     "r": 0.75,
+     "sm": false,
+     "alt": "Gino — New Pack"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "gino-fortification",
+       "r": 0.7988,
+       "sm": false,
+       "alt": "Gino — New Pack"
+      },
+      {
+       "type": "image",
+       "key": "gino-newpack-jollof",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "Gino — New Pack"
+      },
+      {
+       "type": "image",
+       "key": "gino-newpack-asun",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "alt": "Gino — New Pack"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "slug": "myco",
+ "order": 6,
+ "featured": true,
+ "title": "MyCo",
+ "subtitle": "",
+ "type": "In-house product brand",
+ "label": "",
+ "note": "",
+ "skin": {
+  "bg": "#4E2780",
+  "ink": "#FFF4D6",
+  "ac": "#FFC93C"
+ },
+ "tags": [
+  "Motion",
+  "Campaign"
+ ],
+ "credits": [
+  [
+   "Brand",
+   "MyCo"
+  ]
+ ],
+ "cover": {
+  "type": "video",
+  "key": "myco",
+  "r": 0.5625,
+  "sm": false,
+  "alt": "MyCo"
+ },
+ "intro": [],
+ "hero": [
+  {
+   "targets": "99",
+   "tm": "99",
+   "max": "84svh",
+   "items": [
+    {
+     "type": "video",
+     "key": "myco",
+     "r": 0.5625,
+     "sm": false,
+     "alt": "MyCo"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "brief",
+   "heading": "Brief",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "idea",
+   "heading": "Idea",
+   "body": [],
+   "rows": []
+  },
+  {
+   "id": "work",
+   "heading": "Work",
+   "body": [],
+   "rows": [
+    {
+     "targets": "3|2.4",
+     "tm": "1.4|1",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "myco-gif1",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-gif3",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
+       "key": "myco-nsppd-2",
+       "r": 0.75,
+       "w": 1200,
+       "h": 1600,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-ministry",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-gif2",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-gif4",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-gif5",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
+       "key": "myco-nsppd-1",
+       "r": 0.75,
+       "w": 1200,
+       "h": 1600,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
+       "key": "myco-nsppd-3",
+       "r": 0.75,
+       "w": 1200,
+       "h": 1600,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
+       "key": "myco-nsppd-4",
+       "r": 0.75,
+       "w": 1200,
+       "h": 1600,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
+       "key": "myco-nsppd-5",
+       "r": 1.3333,
+       "w": 1440,
+       "h": 1080,
+       "alt": "MyCo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "result",
+   "heading": "Result",
+   "body": [],
+   "rows": []
+  }
+ ]
+}
