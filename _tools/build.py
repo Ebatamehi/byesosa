@@ -72,18 +72,22 @@ def case_main(p, nxt, doodle):
              f'<span class="upnext-t">{title_html(nxt)}</span>{UPNEXT_ARROW}</a>')
     return f'<main id="top"><article class="case" style="{skin_style(p)}">{body}</article></main>'
 
-def cover(p, pre):
+def tile(p, pre):
+    """One project on the work wall: the work itself, uncropped, with a tilted name sticker."""
     it = p['cover']
-    tags = ''.join(f'<li>{E(t)}</li>' for t in p['tags'])
-    fit = 'wide' if it['r'] >= 1.2 else ('tall' if it['r'] < 0.7 else 'mid')
-    status = f'<span class="cover-status mono">{E(p["status"])}</span>' if p.get('status') else ''
-    return (f'<a class="cover" href="{pre}work/{p["slug"]}/index.html" style="{skin_style(p)}">'
-            f'<div class="cover-frame {fit}">{media(it, pre, "media real cover-media", f"aspect-ratio:{it["r"]:.4f}")}</div>'
-            f'<div class="cover-meta"><h3 class="cover-name">{title_html(p)}</h3>'
-            f'<ul class="cover-tags mono">{tags}</ul>{status}</div></a>')
+    credit = ' · '.join(p['tags'])
+    return (f'<a class="jitem wtile" href="{pre}work/{p["slug"]}/index.html" style="--r:{it["r"]:.4f};{skin_style(p)}">'
+            f'{media(it, pre)}<h3 class="wname">{title_html(p)}</h3>'
+            f'<span class="wcredit mono">{E(credit)}</span></a>')
 
-def covers(ps, pre):
-    return '<div class="covers">' + ''.join(cover(p, pre) for p in ps) + '</div>'
+# Row shapes for the wall. Each number is how much picture width a row needs before the next one starts:
+# a small number = one big piece, a large number = several side by side. (desktop, phone)
+WALL_HOME = ('2|1.7|2.5|1.7', '0.7|1|1.5|1|1.5|1.5')
+WALL_ALL = ('2|2.5|2.8|3', '0.7|1|0.7|1.5|1|1.5|1|1.5')
+
+def covers(ps, pre, shape):
+    return (f'<div class="wwall jrow" data-targets="{shape[0]}" data-tm="{shape[1]}" style="--max:999svh">'
+            + ''.join(tile(p, pre) for p in ps) + '</div>')
 
 def build():
     ps = load()
@@ -97,13 +101,13 @@ def build():
         open(f'work/{p["slug"]}/index.html', 'w', encoding='utf-8').write(page)
     # homepage: featured covers
     h = open('index.html', encoding='utf-8').read()
-    new = '<!--covers-->' + covers([p for p in ps if p['featured']], './') + '<!--/covers-->'
+    new = '<!--covers-->' + covers([p for p in ps if p['featured']], './', WALL_HOME) + '<!--/covers-->'
     h, n = re.subn(r'<!--covers-->.*?<!--/covers-->', lambda m: new, h, flags=re.S)
     assert n == 1, 'homepage covers marker missing'
     open('index.html', 'w', encoding='utf-8').write(h)
     # /work/: all covers
     w = open('work/index.html', encoding='utf-8').read()
-    new = '<!--covers-->' + covers(ps, '../') + '<!--/covers-->'
+    new = '<!--covers-->' + covers(ps, '../', WALL_ALL) + '<!--/covers-->'
     w, n = re.subn(r'<!--covers-->.*?<!--/covers-->', lambda m: new, w, flags=re.S)
     assert n == 1, '/work/ covers marker missing'
     open('work/index.html', 'w', encoding='utf-8').write(w)
