@@ -120,7 +120,19 @@ def about():
     os.makedirs('about', exist_ok=True)
     open('about/index.html', 'w', encoding='utf-8').write(page.replace('{{MAIN}}', '<main id="top">' + m + '</main>'))
 
+def menu():
+    """Rewrite the menu on every hand-edited page. About joins it when content/about.json says ready."""
+    ready = json.load(open('content/about.json', encoding='utf-8'))['ready']
+    links = [('Work', 'index.html#work')] + ([('About', 'about/index.html')] if ready else []) + [('Contact', 'index.html#contact')]
+    for f, pre in (('index.html', './'), ('work/index.html', '../'), (SHELL, '../../')):
+        x = open(f, encoding='utf-8').read()
+        ul = '<ul class="menu-links">' + ''.join(f'<li style="--i:{i}"><a href="{pre}{u}"><span class="mono menu-n">{i+1:02d}</span>{t}</a></li>' for i, (t, u) in enumerate(links)) + '</ul>'
+        x, n = re.subn(r'<ul class="menu-links">.*?</ul>', lambda m: ul, x, flags=re.S)
+        assert n == 1, f
+        open(f, 'w', encoding='utf-8').write(x)
+
 def build():
+    menu()
     ps = load()
     shell = open(SHELL, encoding='utf-8').read()
     for i, p in enumerate(ps):
