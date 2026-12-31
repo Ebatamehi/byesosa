@@ -90,3 +90,11 @@ body.menu-open .cs-nav{visibility:hidden}
 .me-door .media{aspect-ratio:.8;transform:rotate(-2deg) translateY(24px);box-shadow:14px 14px #0003;transition:transform .5s var(--ease)}.me-door:hover .media{transform:rotate(0) translateY(8px)}
 .me-door-t{font:900 clamp(84px,17vw,300px)/.8 var(--display);text-transform:uppercase;padding-bottom:88px}.me-door-t span{display:block}.me-door-t span+span{color:var(--gold)}
 @media (width<=767px){.me-door{grid-template-columns:1fr;padding-top:72px}.me-door-t{order:-1;padding-bottom:32px;font-size:27vw}.me-door .media{width:88%;margin:0 auto}}
+/* about: readable story text (sentence case, body font, nothing pinned) */
+.me-story{background:var(--inv-bg);color:var(--inv-ink);grid-template-columns:5fr 7fr;gap:32px 72px;padding:88px var(--margin) 112px;display:grid}
+.me-open{font:600 clamp(32px,3.4vw,52px)/1.12 var(--body);letter-spacing:-.025em;text-wrap:balance;max-width:11em}
+.me-text{gap:1.1em;max-width:32em;font:400 clamp(20px,1.7vw,26px)/1.5 var(--body);display:grid}
+.me-list .big{font-size:clamp(48px,6.4vw,104px)}
+.me-list h3{font:600 clamp(24px,2.1vw,32px)/1.2 var(--body);letter-spacing:-.02em;text-transform:none}
+.me-list li{align-items:baseline}.me-list li p{max-width:32em;font-size:clamp(18px,1.4vw,21px)}.me-list .me-card-n{font-size:36px}
+@media (width<=767px){.me-story{grid-template-columns:1fr;gap:28px;padding:48px var(--margin) 72px}.me-list .me-card-n{font-size:30px}}

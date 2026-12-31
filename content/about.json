@@ -1,11 +1,11 @@
 {
- "_note": "About page. Empty = hidden. In who lines, *word* turns gold. ready puts About in the menu.",
+ "_note": "About page. Empty = hidden. who: first line is the opener, the rest are story paragraphs. ready puts About in the menu.",
  "ready": true,
  "who": [
-  "I'm Esosa. I'm an *art director*.",
-  "I'm not great with words, so I let the *work* talk.",
-  "I design it, *move* it, film it and edit it.",
-  "2027 is the year I do it all *in public*."
+  "I'm Esosa, an art director.",
+  "It started with Supa Strikas. As a kid I traced the comics, then kept on drawing. I wish I'd kept those drawings.",
+  "The first thing I ever got paid for was a logo for my secondary school basketball team. One thousand five hundred naira.",
+  "I've always liked creating. These days I design it, move it, film it and edit it."
  ],
  "do": [
   {

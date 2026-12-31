@@ -99,7 +99,8 @@ def about():
          '<span class="me-sticker s1 mono">Art direction</span><span class="me-sticker s2 mono">Design</span><span class="me-sticker s3 mono">Motion</span></div>'
          '<canvas class="sig-write me-sig" width="994" height="533" role="img" aria-label="byesosa" data-trigger="load"></canvas></section>')
     if a['who']:
-        m += '<section class="me-who"><div class="me-who-pin"><p class="me-kicker mono">Who am I</p><div class="me-lines">' + ''.join(f'<p class="me-line" data-i="{i}">{gold(t)}</p>' for i, t in enumerate(a['who'])) + '</div></div></section>'
+        m += (f'<section class="me-story"><p class="me-open">{gold(a["who"][0])}</p><div class="me-text">'
+              + ''.join(f'<p>{gold(t)}</p>' for t in a['who'][1:]) + '</div></section>')
     def numbered(title, items, cls):
         return (f'<section class="me-list {cls}"><h2 class="big">{title}</h2><ol>' + ''.join(
             f'<li><span class="me-card-n">{i:02d}</span><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></li>' for i, x in enumerate(items, 1)) + '</ol></section>') if items else ''
