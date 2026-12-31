@@ -30,9 +30,53 @@
    "text": "I use AI tools the way I use any other tool: to make the picture in my head show up on the screen."
   }
  ],
- "quote": "",
- "matters": [],
- "approach": [],
+ "quote": "A design is right when it comes from a voice, a point of view. You should be able to tell a designer from their work.",
+ "matters": [
+  {
+   "title": "It must be on brand",
+   "text": "Any work that goes out has to belong to the brand it's for."
+  },
+  {
+   "title": "It must communicate",
+   "text": "Looking good is not enough. It has to say something, properly."
+  },
+  {
+   "title": "Professional, always",
+   "text": "Timelines can flex, because different jobs need different ones. Professionalism and proper communication don't."
+  }
+ ],
+ "approach": [
+  {
+   "title": "Understand the brief",
+   "text": "First, what is this job really asking for?"
+  },
+  {
+   "title": "Research it",
+   "text": "I dig in before I draw anything."
+  },
+  {
+   "title": "Sketch and iterate",
+   "text": "Ideas go down, change, and grow into two different concepts. I explore both."
+  },
+  {
+   "title": "Settle and design",
+   "text": "One concept makes it to the main software, and I start designing it."
+  }
+ ],
  "numbers": [],
- "books": []
+ "books": [
+  {
+   "title": "Giants of Enterprise",
+   "author": "Richard S. Tedlow"
+  },
+  {
+   "title": "Poor Charlie's Almanack",
+   "author": "Charles T. Munger"
+  },
+  {
+   "title": "Think Small",
+   "author": "Owain Service and Rory Gallagher"
+  }
+ ],
+ "away": "Football, watching it and playing it. And I recently discovered that I enjoy being on a farm."
 }

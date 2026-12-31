@@ -104,17 +104,18 @@ def about():
     def numbered(title, items, cls):
         return (f'<section class="me-list {cls}"><h2 class="big">{title}</h2><ol>' + ''.join(
             f'<li><span class="me-card-n">{i:02d}</span><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></li>' for i, x in enumerate(items, 1)) + '</ol></section>') if items else ''
+    if a['quote']: m += f'<section class="me-voice"><p>{E(a["quote"])}</p></section>'
     m += numbered('What I do', a['do'], 'do')
-    if a['quote']: m += f'<section class="me-list"><p class="me-quote">{E(a["quote"])}</p></section>'
-    m += numbered('What matters to me', a['matters'], 'matters')
     if a['approach']:
-        m += '<section class="me-approach"><h2 class="big">Approach</h2><ol class="me-cards">' + ''.join(
+        m += '<section class="me-how"><h2 class="big">How I work</h2><ol class="me-cards">' + ''.join(
             f'<li class="me-card" style="--t:{tilt[i % 4]}"><span class="me-card-n">{i+1:02d}</span><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></li>' for i, x in enumerate(a['approach'])) + '</ol></section>'
-    if a['numbers']:
-        m += '<section class="me-nums">' + ''.join(f'<p><b>{E(x["n"])}</b><span class="mono">{E(x["label"])}</span></p>' for x in a['numbers']) + '</section>'
+    if a['matters']:
+        m += '<section class="me-firm"><h2 class="big">What I won\'t compromise on</h2><div>' + ''.join(
+            f'<div><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></div>' for x in a['matters']) + '</div></section>'
+    if a.get('away'): m += f'<section class="me-away"><h2 class="big">Away from the desk</h2><p>{E(a["away"])}</p></section>'
     if a['books']:
-        m += '<section class="me-list books"><h2 class="big">Books</h2><ol>' + ''.join(
-            f'<li><h3>{E(x["title"])}</h3><p class="mono">{E(x["author"])}</p><p>{E(x.get("note", ""))}</p></li>' for x in a['books']) + '</ol></section>'
+        m += '<section class="me-books"><h2 class="big">On the shelf</h2><ul>' + ''.join(
+            f'<li style="--t:{tilt[i % 4]}"><h3>{E(x["title"])}</h3><p>{E(x["author"])}</p></li>' for i, x in enumerate(a['books'])) + '</ul></section>'
     m += f'<footer class="end me-end"><a class="me-next" href="../index.html#contact"><span class="me-next-t">Contact</span></a></footer>'
     page = open(SHELL, encoding='utf-8').read().replace('../../', '../').replace('{{TITLE}}', 'Esosa').replace('{{BODYSTYLE}}', '')
     page = page.replace('href="../work/index.html"><svg class="hand hand-back', 'href="../index.html"><svg class="hand hand-back').replace('</svg><span>Work</span>', '</svg><span>Home</span>', 1)
