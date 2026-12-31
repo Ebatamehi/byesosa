@@ -169,5 +169,32 @@ def build():
 
 UPNEXT_ARROW = open('_tools/upnext-arrow.svg', encoding='utf-8').read() if os.path.exists('_tools/upnext-arrow.svg') else ''
 
+def seo():
+    """Titles, descriptions, canonical links, sitemap and robots so search engines can list every page."""
+    site = 'https://www.byesosa.com/'
+    ab = json.load(open('content/about.json', encoding='utf-8'))
+    home = f'{ab["who"][0]} Art direction, design and motion.'
+    pages = [('index.html', '', 'Esosa, Art Director | byesosa', home), ('work/index.html', 'work/', 'Work | byesosa', 'Campaigns, brand identities and motion by Esosa, an art director.'),
+             ('about/index.html', 'about/', 'About Esosa, Art Director | byesosa', ab['quote'])]
+    for p in load():
+        name = p['title'] + (' ' + p['subtitle'] if p['subtitle'] else '')
+        pages.append((f'work/{p["slug"]}/index.html', f'work/{p["slug"]}/', f'{name} | byesosa', p['headline'] + '. Case study by Esosa.' if not p['headline'].endswith('?') else p['headline'] + ' Case study by Esosa.'))
+    for f, u, t, d in pages:
+        x = open(f, encoding='utf-8').read()
+        x = re.sub(r'<title>.*?</title>', f'<title>{E(t)}</title>', x, count=1)
+        x = re.sub(r'<!--seo-->.*?<!--/seo-->', '', x, flags=re.S)
+        x = re.sub(r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{E(t)}">', x, count=1)
+        extra = ''
+        if not u:
+            extra = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@graph": [
+                {"@type": "WebSite", "name": "byesosa", "url": site},
+                {"@type": "Person", "name": "Esosa", "alternateName": "byesosa", "jobTitle": "Art Director", "url": site, "sameAs": ["https://instagram.com/by.esosa", "https://www.tiktok.com/@by.esosa", "https://www.youtube.com/@by-esosa", "https://x.com/by_esosa", "https://www.linkedin.com/in/byesosa"]}]}) + '</script>'
+        tag = f'<!--seo--><meta name="description" content="{E(d)}"><meta property="og:description" content="{E(d)}"><meta property="og:url" content="{site}{u}"><meta property="og:site_name" content="byesosa"><link rel="canonical" href="{site}{u}">{extra}<!--/seo-->'
+        x = x.replace('</title>', '</title>' + tag, 1)
+        open(f, 'w', encoding='utf-8').write(x)
+    open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(f'<url><loc>{site}{u}</loc></url>\n' for _, u, _, _ in pages) + '</urlset>\n')
+    open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {site}sitemap.xml\n')
+
 if __name__ == '__main__':
     build()
+    seo()
