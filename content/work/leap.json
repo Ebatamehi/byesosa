@@ -34,7 +34,7 @@
   "type": "video",
   "key": "leap",
   "r": 0.5625,
-  "sm": false,
+  "sm": true,
   "alt": "LEAP by Digiengage"
  },
  "hero": [
@@ -51,7 +51,7 @@
    "type": "video",
    "key": "leap",
    "r": 0.5625,
-   "sm": false,
+   "sm": true,
    "alt": "LEAP by Digiengage"
   },
   {

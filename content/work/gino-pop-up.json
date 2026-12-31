@@ -38,7 +38,7 @@
   "type": "video",
   "key": "gino-popup",
   "r": 0.5625,
-  "sm": false,
+  "sm": true,
   "alt": "Gino — Pop-Up Party"
  },
  "hero": [
@@ -54,7 +54,7 @@
    "type": "video",
    "key": "gino-popup",
    "r": 0.5625,
-   "sm": false,
+   "sm": true,
    "alt": "Gino — Pop-Up Party"
   },
   {
@@ -271,7 +271,7 @@
        "type": "video",
        "key": "gino-spice",
        "r": 0.5625,
-       "sm": false,
+       "sm": true,
        "alt": "Gino — Pop-Up Party"
       },
       {

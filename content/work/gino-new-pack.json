@@ -166,7 +166,7 @@
        "type": "video",
        "key": "gino-fortification",
        "r": 0.7988,
-       "sm": false,
+       "sm": true,
        "alt": "Gino — New Pack"
       }
      ],

@@ -1,8 +1,34 @@
 {
- "_note": "About page. Empty = hidden. In who lines, *word* turns gold. Set ready to true to add About to the menu.",
- "ready": false,
- "who": [],
- "do": [],
+ "_note": "About page. Empty = hidden. In who lines, *word* turns gold. ready puts About in the menu.",
+ "ready": true,
+ "who": [
+  "I'm Esosa. I'm an *art director*.",
+  "I'm not great with words, so I let the *work* talk.",
+  "I design it, *move* it, film it and edit it.",
+  "2027 is the year I do it all *in public*."
+ ],
+ "do": [
+  {
+   "title": "Art direction",
+   "text": "I decide how it looks and feels, and why. For a campaign, an event or a whole brand, from the first idea to everything that goes out."
+  },
+  {
+   "title": "Brand and campaign design",
+   "text": "Logos, wordmarks, guidelines, posters, decks and the social feed. The system, and all the pieces that have to live inside it."
+  },
+  {
+   "title": "Motion",
+   "text": "Logo stings, launch films, reels and podcast intros. If it can move, I want to see it move."
+  },
+  {
+   "title": "Video",
+   "text": "I go there, set up, record the sound, film it, cut it and caption it."
+  },
+  {
+   "title": "AI image and video",
+   "text": "I use AI tools the way I use any other tool: to make the picture in my head show up on the screen."
+  }
+ ],
  "quote": "",
  "matters": [],
  "approach": [],

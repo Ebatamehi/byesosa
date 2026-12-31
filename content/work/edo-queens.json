@@ -35,7 +35,7 @@
   "type": "video",
   "key": "edo",
   "r": 0.8,
-  "sm": false,
+  "sm": true,
   "alt": "Edo Queens FC"
  },
  "hero": [
@@ -52,7 +52,7 @@
    "type": "video",
    "key": "edo",
    "r": 0.8,
-   "sm": false,
+   "sm": true,
    "alt": "Edo Queens FC"
   },
   {

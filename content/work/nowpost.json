@@ -34,7 +34,7 @@
   "type": "video",
   "key": "nowpost",
   "r": 0.8,
-  "sm": false,
+  "sm": true,
   "alt": "NowPost"
  },
  "hero": [
@@ -51,7 +51,7 @@
    "type": "video",
    "key": "nowpost",
    "r": 0.8,
-   "sm": false,
+   "sm": true,
    "alt": "NowPost"
   },
   {

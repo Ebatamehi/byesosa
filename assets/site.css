@@ -85,3 +85,8 @@ body.menu-open .cs-nav{visibility:hidden}
 .cs-copy{grid-template-columns:1fr;padding:48px var(--margin)}.cs-pull{padding:80px var(--margin) 72px}
 .cs-part{padding-top:72px}.cs-part-head{grid-template-columns:1fr;gap:10px;margin-bottom:24px}.cs-end{margin-top:72px;padding-top:72px}.cs-end .cs-copy{padding:32px 0 40px}
 }
+/* homepage door to About */
+.me-door{background:var(--burg);color:var(--cream);grid-template-columns:5fr 7fr;align-items:end;gap:0 var(--gutter);padding:104px var(--margin) 0;display:grid;position:relative;overflow:hidden}
+.me-door .media{aspect-ratio:.8;transform:rotate(-2deg) translateY(24px);box-shadow:14px 14px #0003;transition:transform .5s var(--ease)}.me-door:hover .media{transform:rotate(0) translateY(8px)}
+.me-door-t{font:900 clamp(84px,17vw,300px)/.8 var(--display);text-transform:uppercase;padding-bottom:88px}.me-door-t span{display:block}.me-door-t span+span{color:var(--gold)}
+@media (width<=767px){.me-door{grid-template-columns:1fr;padding-top:72px}.me-door-t{order:-1;padding-bottom:32px;font-size:27vw}.me-door .media{width:88%;margin:0 auto}}
