@@ -258,14 +258,14 @@
        "type": "video",
        "key": "leap-promo",
        "r": 0.5625,
-       "sm": false,
+       "sm": true,
        "alt": "LEAP by Digiengage"
       },
       {
        "type": "video",
        "key": "leap-endframe",
        "r": 0.5625,
-       "sm": false,
+       "sm": true,
        "alt": "LEAP by Digiengage"
       }
      ],

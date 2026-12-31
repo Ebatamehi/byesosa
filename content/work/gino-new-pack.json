@@ -38,7 +38,7 @@
   "type": "video",
   "key": "gino-newpack",
   "r": 0.75,
-  "sm": false,
+  "sm": true,
   "alt": "Gino — New Pack"
  },
  "hero": [
@@ -55,7 +55,7 @@
    "type": "video",
    "key": "gino-newpack",
    "r": 0.75,
-   "sm": false,
+   "sm": true,
    "alt": "Gino — New Pack"
   },
   {
@@ -159,7 +159,7 @@
        "type": "video",
        "key": "gino-newpack",
        "r": 0.75,
-       "sm": false,
+       "sm": true,
        "alt": "Gino — New Pack"
       },
       {

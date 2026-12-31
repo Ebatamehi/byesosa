@@ -118,7 +118,7 @@
        "type": "video",
        "key": "myco-ministry",
        "r": 0.5625,
-       "sm": false,
+       "sm": true,
        "alt": "MyCo"
       }
      ],
