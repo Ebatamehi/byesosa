@@ -62,24 +62,95 @@
   {
    "id": "brief",
    "heading": "Brief",
-   "body": [],
-   "rows": []
+   "body": [
+    "Gino was launching its spices, Red Hot Pepper, Curry and Thyme, under one line: No Spice, No Vibe. The pop-up party was the way in."
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-nospice",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-nospice-2",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "idea",
    "heading": "Idea",
-   "body": [],
-   "rows": []
+   "body": [
+    "Go to different places in Nigeria and throw a proper festival. A day of food and a day of fashion.",
+    "Each city got its own look, tied directly to its landmarks, down to the wordmark and the typography."
+   ],
+   "rows": [
+    {
+     "targets": "6|4",
+     "tm": "1",
+     "max": "999svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-popup-wm-abuja",
+       "r": 3.5,
+       "w": 560,
+       "h": 160,
+       "alt": "Gino — Pop-Up Party, Abuja wordmark"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-wm-enugu",
+       "r": 3.2896,
+       "w": 602,
+       "h": 183,
+       "alt": "Gino — Pop-Up Party, Enugu wordmark"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-wm-jos",
+       "r": 1.5469,
+       "w": 495,
+       "h": 320,
+       "alt": "Gino — Pop-Up Party, Jos wordmark"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-wm-ph",
+       "r": 2.907,
+       "w": 750,
+       "h": 258,
+       "alt": "Gino — Pop-Up Party, Port Harcourt wordmark"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "work",
    "heading": "Work",
-   "body": [],
+   "body": [
+    "I made everything that went out for the pop-up party, from beginning to end. The No Spice, No Vibe logo, the concepts and the look of each city. It was printed on T-shirts and event branding, and it promoted the party on social media."
+   ],
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
+     "targets": "3.9",
+     "tm": "0.7|1.5|1.5",
+     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -120,20 +191,59 @@
        "w": 1280,
        "h": 1600,
        "alt": "Gino — Pop-Up Party"
+      }
+     ]
+    },
+    {
+     "targets": "99",
+     "tm": "1.5",
+     "max": "999svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-popup-fashion-abuja",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party, Abuja fashion poster"
       },
+      {
+       "type": "image",
+       "key": "gino-popup-fashion-enugu",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party, Enugu fashion poster"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-fashion-jos",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party, Jos fashion poster"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-fashion-ph",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party, Port Harcourt fashion poster"
+      }
+     ]
+    },
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh",
+     "items": [
       {
        "type": "image",
        "key": "gino-popup-wide",
        "r": 4.0,
        "w": 1600,
        "h": 400,
-       "alt": "Gino — Pop-Up Party"
-      },
-      {
-       "type": "video",
-       "key": "gino-spice",
-       "r": 0.5625,
-       "sm": false,
        "alt": "Gino — Pop-Up Party"
       }
      ]
@@ -145,19 +255,19 @@
      "items": [
       {
        "type": "image",
-       "key": "gino-nospice",
-       "r": 0.8,
-       "w": 1280,
-       "h": 1600,
-       "alt": "Gino — Pop-Up Party"
+       "key": "gino-popup-tees",
+       "r": 1.0,
+       "w": 1080,
+       "h": 1080,
+       "alt": "Gino — Pop-Up Party, the team in printed event T-shirts"
       },
       {
        "type": "image",
-       "key": "gino-nospice-2",
-       "r": 0.8,
-       "w": 1280,
-       "h": 1600,
-       "alt": "Gino — Pop-Up Party"
+       "key": "gino-popup-crowd",
+       "r": 1.0,
+       "w": 1080,
+       "h": 1080,
+       "alt": "Gino — Pop-Up Party, dancing at the event"
       }
      ]
     }
@@ -166,8 +276,25 @@
   {
    "id": "result",
    "heading": "Result",
-   "body": [],
-   "rows": []
+   "body": [
+    "The turnout was massive. For the Lagos launch alone, the page went from 0 to 1,800 followers in a week."
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "gino-spice",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "Gino — Pop-Up Party"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

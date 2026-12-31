@@ -89,6 +89,37 @@ def covers(ps, pre, shape):
     return (f'<div class="wwall jrow" data-targets="{shape[0]}" data-tm="{shape[1]}" style="--max:999svh">'
             + ''.join(tile(p, pre) for p in ps) + '</div>')
 
+def about():
+    """/about/ from content/about.json. Every section stays hidden until it has text."""
+    a = json.load(open('content/about.json', encoding='utf-8'))
+    gold = lambda t: re.sub(r'\*(.+?)\*', r'<em>\1</em>', E(t))
+    tilt = ['-2.5deg', '1.5deg', '-1deg', '2deg']
+    m = ('<section class="me-hero" aria-label="Esosa"><h1 class="me-name" aria-label="Esosa"><span>Eso</span><span>sa</span></h1>'
+         '<div class="me-portrait"><figure class="media real" style="aspect-ratio:.8" data-ratio=".8"><img src="../media/esosa.webp" alt="Esosa" width="1122" height="1402" fetchpriority="high"></figure>'
+         '<span class="me-sticker s1 mono">Art direction</span><span class="me-sticker s2 mono">Design</span><span class="me-sticker s3 mono">Motion</span></div>'
+         '<canvas class="sig-write me-sig" width="994" height="533" role="img" aria-label="byesosa" data-trigger="load"></canvas></section>')
+    if a['who']:
+        m += '<section class="me-who"><div class="me-who-pin"><p class="me-kicker mono">Who am I</p><div class="me-lines">' + ''.join(f'<p class="me-line" data-i="{i}">{gold(t)}</p>' for i, t in enumerate(a['who'])) + '</div></div></section>'
+    def numbered(title, items, cls):
+        return (f'<section class="me-list {cls}"><h2 class="big">{title}</h2><ol>' + ''.join(
+            f'<li><span class="me-card-n">{i:02d}</span><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></li>' for i, x in enumerate(items, 1)) + '</ol></section>') if items else ''
+    m += numbered('What I do', a['do'], 'do')
+    if a['quote']: m += f'<section class="me-list"><p class="me-quote">{E(a["quote"])}</p></section>'
+    m += numbered('What matters to me', a['matters'], 'matters')
+    if a['approach']:
+        m += '<section class="me-approach"><h2 class="big">Approach</h2><ol class="me-cards">' + ''.join(
+            f'<li class="me-card" style="--t:{tilt[i % 4]}"><span class="me-card-n">{i+1:02d}</span><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></li>' for i, x in enumerate(a['approach'])) + '</ol></section>'
+    if a['numbers']:
+        m += '<section class="me-nums">' + ''.join(f'<p><b>{E(x["n"])}</b><span class="mono">{E(x["label"])}</span></p>' for x in a['numbers']) + '</section>'
+    if a['books']:
+        m += '<section class="me-list books"><h2 class="big">Books</h2><ol>' + ''.join(
+            f'<li><h3>{E(x["title"])}</h3><p class="mono">{E(x["author"])}</p><p>{E(x.get("note", ""))}</p></li>' for x in a['books']) + '</ol></section>'
+    m += f'<footer class="end me-end"><a class="me-next" href="../index.html#contact"><span class="me-next-t">Contact</span></a></footer>'
+    page = open(SHELL, encoding='utf-8').read().replace('../../', '../').replace('{{TITLE}}', 'Esosa').replace('{{BODYSTYLE}}', '')
+    page = page.replace('href="../work/index.html"><svg class="hand hand-back', 'href="../index.html"><svg class="hand hand-back').replace('</svg><span>Work</span>', '</svg><span>Home</span>', 1)
+    os.makedirs('about', exist_ok=True)
+    open('about/index.html', 'w', encoding='utf-8').write(page.replace('{{MAIN}}', '<main id="top">' + m + '</main>'))
+
 def build():
     ps = load()
     shell = open(SHELL, encoding='utf-8').read()
@@ -111,6 +142,7 @@ def build():
     w, n = re.subn(r'<!--covers-->.*?<!--/covers-->', lambda m: new, w, flags=re.S)
     assert n == 1, '/work/ covers marker missing'
     open('work/index.html', 'w', encoding='utf-8').write(w)
+    about()
     subprocess.run(['python3', '_tools/bust.py'], check=True, stdout=subprocess.DEVNULL)
     print('built', len(ps), 'projects')
 

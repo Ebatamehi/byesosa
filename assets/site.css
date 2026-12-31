@@ -31,3 +31,9 @@
 .jitem.cut,.jitem.cut .media.real{background:none}
 .case-gallery>.jrow+.jrow{margin-top:4px}
 .chapter-body{font-size:clamp(18px,1.6vw,26px)}
+/* about: numbered lists + numbers */
+.me-list{padding:var(--section) var(--margin) 0}.me-list .big{font-size:clamp(56px,11vw,170px)}
+.me-list ol{list-style:none;margin:40px 0 0;padding:0}.me-list li{border-top:1.5px solid color-mix(in srgb,var(--ink) 22%,transparent);grid-template-columns:120px 1fr 1fr;gap:8px 24px;padding:28px 0;display:grid}
+.me-list h3{font:900 clamp(32px,4vw,60px)/.9 var(--display);text-transform:uppercase}.books li{grid-template-columns:1fr 1fr 1fr}
+.me-nums{padding:var(--section) var(--margin) 0;flex-wrap:wrap;gap:40px 80px;display:flex}.me-nums b{font:900 clamp(96px,16vw,240px)/.8 var(--display);color:var(--gold);display:block}.me-nums span{margin-top:12px;display:block}
+@media (width<=767px){.me-list li,.books li{grid-template-columns:1fr}.me-list .me-card-n{font-size:40px}}

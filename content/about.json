@@ -1,0 +1,11 @@
+{
+ "_note": "About page. Empty = hidden. In who lines, *word* turns gold. Set ready to true to add About to the menu.",
+ "ready": false,
+ "who": [],
+ "do": [],
+ "quote": "",
+ "matters": [],
+ "approach": [],
+ "numbers": [],
+ "books": []
+}
