@@ -27,9 +27,7 @@
 .wtile:focus-visible{outline-offset:-4px;z-index:3}
 @media (width<=767px){.wwall.jrow{margin-bottom:96px}.wname{font-size:clamp(22px,12cqw,44px);bottom:14px;left:10px}}
 @media (hover:none){.wcredit{display:none}}
-/* statement */
-.state{background:var(--bg);color:var(--ink);padding:var(--section) var(--margin) calc(var(--section) + 4vw);overflow-x:clip}
-.state p{font:900 clamp(64px,17.5vw,300px)/.8 var(--display);text-transform:uppercase;letter-spacing:-.01em}
-.state span{display:block;white-space:nowrap}
-.state .s2{font-size:.62em;margin:.1em 0 0 .9em}
-.state .s3{text-transform:none;color:var(--gold);font-size:1.5em;margin-top:.13em;transform:rotate(-3deg);transform-origin:0 100%}
+/* cut-out images (transparent) */
+.jitem.cut,.jitem.cut .media.real{background:none}
+.case-gallery>.jrow+.jrow{margin-top:4px}
+.chapter-body{font-size:clamp(18px,1.6vw,26px)}

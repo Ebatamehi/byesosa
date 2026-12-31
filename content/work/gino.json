@@ -62,20 +62,91 @@
   {
    "id": "brief",
    "heading": "Brief",
-   "body": [],
+   "body": [
+    "Gino wanted the day branded. The whole event location had to be decorated, with materials for every product used in the launch."
+   ],
    "rows": []
   },
   {
    "id": "idea",
    "heading": "Idea",
-   "body": [],
-   "rows": []
+   "body": [
+    "Vibrance. Fun African patterns, and one look tying the online to the physical, so the prints and the posts felt like the same thing.",
+    "We wanted a space where people were comfortable standing and taking pictures."
+   ],
+   "rows": [
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-wjd-guest-1",
+       "r": 0.6303,
+       "w": 525,
+       "h": 833,
+       "alt": "Gino — World Jollof Day, guest posing with the printed banner",
+       "cut": true
+      },
+      {
+       "type": "image",
+       "key": "gino-wjd-guest-2",
+       "r": 0.666,
+       "w": 624,
+       "h": 937,
+       "alt": "Gino — World Jollof Day, guest posing with the printed banner",
+       "cut": true
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "work",
    "heading": "Work",
-   "body": [],
+   "body": [
+    "I created the physical materials that were printed for the location. Then I made most of the online promo that followed."
+   ],
    "rows": [
+    {
+     "targets": "3",
+     "tm": "1.5",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-wjd-festival",
+       "r": 2.011,
+       "w": 1283,
+       "h": 638,
+       "alt": "Gino — World Jollof Day, festival banner"
+      },
+      {
+       "type": "image",
+       "key": "gino-wjd-asun",
+       "r": 2.0157,
+       "w": 1409,
+       "h": 699,
+       "alt": "Gino — World Jollof Day, asun rice banner"
+      }
+     ]
+    },
+    {
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh",
+     "items": [
+      {
+       "type": "image",
+       "key": "gino-wjd-back",
+       "r": 1.8987,
+       "w": 1500,
+       "h": 790,
+       "alt": "Gino — World Jollof Day, record banner"
+      }
+     ]
+    },
     {
      "targets": "3|2.4",
      "tm": "1.4|1",
@@ -104,7 +175,9 @@
   {
    "id": "result",
    "heading": "Result",
-   "body": [],
+   "body": [
+    "Hilda Baci and Gino broke two Guinness World Records. We were number 1 trending on X. The page grew from around 70,000 followers to over 100,000."
+   ],
    "rows": []
   }
  ]

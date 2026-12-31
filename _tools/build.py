@@ -28,7 +28,7 @@ def rows(rs, pre):
     out = ''
     for r in rs:
         out += (f'<div class="jrow" data-targets="{r["targets"]}" data-tm="{r["tm"]}" style="--max:{r["max"]}">'
-                + ''.join(f'<div class="jitem" style="--r:{i["r"]:.4f}">{media(i, pre)}</div>' for i in r['items'])
+                + ''.join(f'<div class="jitem{" cut" if i.get("cut") else ""}" style="--r:{i["r"]:.4f}">{media(i, pre)}</div>' for i in r['items'])
                 + '</div>')
     return out
 
