@@ -4,22 +4,30 @@
  "featured": true,
  "title": "MyCo",
  "subtitle": "",
- "type": "In-house product brand",
- "label": "",
+ "headline": "Making admin software feel like something people use",
  "note": "",
  "skin": {
-  "bg": "#4E2780",
-  "ink": "#FFF4D6",
-  "ac": "#FFC93C"
+  "bg": "#3F2E57",
+  "ink": "#FFF9E8",
+  "ac": "#FFF27A",
+  "aci": "#3F2E57"
  },
  "tags": [
   "Motion",
   "Campaign"
  ],
- "credits": [
+ "meta": [
   [
-   "Brand",
+   "Client",
    "MyCo"
+  ],
+  [
+   "Role",
+   "Social Design, Video & Motion"
+  ],
+  [
+   "Year",
+   "2026"
   ]
  ],
  "cover": {
@@ -29,45 +37,102 @@
   "sm": false,
   "alt": "MyCo"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "myco",
-     "r": 0.5625,
-     "sm": false,
-     "alt": "MyCo"
-    }
-   ]
+   "type": "image",
+   "key": "myco-nsppd-3",
+   "r": 0.75,
+   "w": 1200,
+   "h": 1600,
+   "alt": "MyCo"
+  },
+  {
+   "type": "video",
+   "key": "myco",
+   "r": 0.5625,
+   "sm": false,
+   "alt": "MyCo"
+  },
+  {
+   "type": "video",
+   "key": "myco-gif1",
+   "r": 0.75,
+   "sm": false,
+   "alt": "MyCo"
+  },
+  {
+   "type": "image",
+   "key": "myco-nsppd-4",
+   "r": 0.75,
+   "w": 1200,
+   "h": 1600,
+   "alt": "MyCo"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
+ "stats": [],
+ "challenge": {
+  "h": "Nobody gets excited about admin",
+  "media": {
+   "type": "image",
+   "key": "myco-nsppd-2",
+   "r": 0.75,
+   "w": 1200,
+   "h": 1600,
+   "alt": "MyCo"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "MyCo puts the running of an organisation in one place: members, payments, events, registrations, announcements. Churches use it. So can associations, communities and businesses.",
+   "It's useful, and it's hard to picture. A list of features won't make anyone stop scrolling."
+  ]
+ },
+ "approach": {
+  "h": "There's a MyCo for that",
+  "media": {
+   "type": "video",
+   "key": "myco-gif3",
+   "r": 0.75,
+   "sm": false,
+   "alt": "MyCo"
   },
+  "body": [
+   "So we start with the person. Managing a church? Managing a business? Then MyCo turns up as the answer.",
+   "I work with a copywriter on the calendar and the campaigns, then handle the design, the motion and the edit. Plain questions, clean screens, one idea at a time."
+  ]
+ },
+ "pull": "Start with the person. The product turns up as the answer.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
+   "h": "The films",
+   "t": "Short vertical pieces that go from the problem to the product in a few seconds.",
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
+     "items": [
+      {
+       "type": "video",
+       "key": "myco",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-ministry",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "MyCo"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh"
+    }
+   ]
+  },
+  {
+   "h": "The moving carousel",
+   "t": "What is it? How does it work? Who's it for? Five slides, five questions, all of them moving.",
+   "rows": [
+    {
      "items": [
       {
        "type": "video",
@@ -78,29 +143,14 @@
       },
       {
        "type": "video",
-       "key": "myco-gif3",
-       "r": 0.75,
-       "sm": false,
-       "alt": "MyCo"
-      },
-      {
-       "type": "image",
-       "key": "myco-nsppd-2",
-       "r": 0.75,
-       "w": 1200,
-       "h": 1600,
-       "alt": "MyCo"
-      },
-      {
-       "type": "video",
-       "key": "myco-ministry",
-       "r": 0.5625,
-       "sm": false,
-       "alt": "MyCo"
-      },
-      {
-       "type": "video",
        "key": "myco-gif2",
+       "r": 0.75,
+       "sm": false,
+       "alt": "MyCo"
+      },
+      {
+       "type": "video",
+       "key": "myco-gif3",
        "r": 0.75,
        "sm": false,
        "alt": "MyCo"
@@ -118,7 +168,20 @@
        "r": 0.75,
        "sm": false,
        "alt": "MyCo"
-      },
+      }
+     ],
+     "targets": "3.6",
+     "tm": "0.7|1.4|1.4",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Off the screen",
+   "t": "At the NSPPD UK Prayer Conference 2026, MyCo simplified the process for volunteers. The brand went along on shirts, caps, badges and boxes.",
+   "rows": [
+    {
+     "items": [
       {
        "type": "image",
        "key": "myco-nsppd-1",
@@ -145,21 +208,48 @@
       },
       {
        "type": "image",
+       "key": "myco-shirt",
+       "r": 0.7072,
+       "w": 1075,
+       "h": 1520,
+       "sm": false,
+       "alt": "MyCo"
+      }
+     ],
+     "targets": "99",
+     "tm": "1.4",
+     "max": "999svh"
+    },
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "myco-nsppd-2",
+       "r": 0.75,
+       "w": 1200,
+       "h": 1600,
+       "alt": "MyCo"
+      },
+      {
+       "type": "image",
        "key": "myco-nsppd-5",
        "r": 1.3333,
        "w": 1440,
        "h": 1080,
        "alt": "MyCo"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     }
    ]
-  },
-  {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
   }
- ]
+ ],
+ "result": {
+  "h": "From the calendar to the crowd",
+  "body": [
+   "One friendly voice, whether you meet MyCo on your phone or on the back of somebody's shirt."
+  ]
+ }
 }

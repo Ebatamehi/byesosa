@@ -4,26 +4,30 @@
  "featured": true,
  "title": "LEAP by Digiengage",
  "subtitle": "",
- "type": "Agency event series",
- "label": "",
+ "headline": "An online event with the energy of a sticker book",
  "note": "",
  "skin": {
   "bg": "#FF5FA2",
   "ink": "#1A1A1A",
-  "ac": "#C6F432"
+  "ac": "#C6F432",
+  "aci": "#1A1A1A"
  },
  "tags": [
   "Identity",
   "Campaign"
  ],
- "credits": [
+ "meta": [
   [
-   "Brand",
-   "LEAP"
+   "Client",
+   "LEAP by Digiengage"
   ],
   [
-   "Agency",
-   "Digiengage"
+   "Role",
+   "Creative Direction & Branding"
+  ],
+  [
+   "Year",
+   "2026"
   ]
  ],
  "cover": {
@@ -33,59 +37,153 @@
   "sm": false,
   "alt": "LEAP by Digiengage"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "leap",
-     "r": 0.5625,
-     "sm": false,
-     "alt": "LEAP by Digiengage"
-    }
-   ]
+   "type": "image",
+   "key": "leap-flyer1",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "LEAP by Digiengage"
+  },
+  {
+   "type": "video",
+   "key": "leap",
+   "r": 0.5625,
+   "sm": false,
+   "alt": "LEAP by Digiengage"
+  },
+  {
+   "type": "image",
+   "key": "leap-pink",
+   "r": 0.8,
+   "w": 1080,
+   "h": 1350,
+   "alt": "LEAP by Digiengage"
+  },
+  {
+   "type": "video",
+   "key": "leap-reveal",
+   "r": 0.5625,
+   "sm": false,
+   "alt": "LEAP by Digiengage"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
+ "stats": [
+  [
+   "2",
+   "editions, two full looks"
+  ]
+ ],
+ "challenge": {
+  "h": "Another webinar? No, thank you.",
+  "media": {
+   "type": "image",
+   "key": "leap-attend",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "LEAP by Digiengage"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "LEAP is Digiengage's online event series for marketing people. It talks about culture, brands and growth, and it happens on Zoom.",
+   "That's the problem. There's no venue, no lights and no crowd outside. The branding has to be the thing that makes it feel like an event."
+  ]
+ },
+ "approach": {
+  "h": "Give every edition its own wardrobe",
+  "media": {
+   "type": "image",
+   "key": "leap-two-heads",
+   "r": 1.7758,
+   "w": 1600,
+   "h": 901,
+   "alt": "LEAP by Digiengage"
   },
+  "body": [
+   "I did the entire branding for LEAP: the creative direction, the aesthetic, the look and feel, and each version of it.",
+   "Chunky lettering, thick outlines, stickers, browser windows and colours that refuse to behave. The attitude stays. The outfit changes with the topic."
+  ]
+ },
+ "pull": "No venue. No lights. So the branding had to be the event.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
+   "h": "LEAP 4.0",
+   "t": "Culture as a Growth Strategy. Pink grid, orange and lime, and a globe covered in stickers.",
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
      "items": [
-      {
-       "type": "video",
-       "key": "leap-promo",
-       "r": 0.5625,
-       "sm": false,
-       "alt": "LEAP by Digiengage"
-      },
       {
        "type": "image",
        "key": "leap-pink",
        "r": 0.8,
        "w": 1080,
        "h": 1350,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "leap-today",
+       "r": 0.8,
+       "w": 1080,
+       "h": 1350,
+       "alt": "LEAP by Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "88svh"
+    }
+   ]
+  },
+  {
+   "h": "LEAP 5.0",
+   "t": "The New Rules of Brand Growth. Cooler blues, bubble lettering, and speakers presented like headliners.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "leap-topic",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "leap-share",
+       "r": 1.81,
+       "w": 1600,
+       "h": 884,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "1.7",
+     "max": "999svh"
+    },
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "leap-flyer1",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "leap-flyer2",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "sm": false,
        "alt": "LEAP by Digiengage"
       },
       {
@@ -98,35 +196,20 @@
       },
       {
        "type": "image",
-       "key": "leap-shirt",
-       "r": 1.5,
-       "w": 1536,
-       "h": 1024,
-       "alt": "LEAP by Digiengage"
-      },
-      {
-       "type": "video",
-       "key": "leap-endframe",
-       "r": 0.5625,
+       "key": "leap-attend",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
        "sm": false,
        "alt": "LEAP by Digiengage"
-      },
-      {
-       "type": "image",
-       "key": "leap-today",
-       "r": 0.8,
-       "w": 1080,
-       "h": 1350,
-       "alt": "LEAP by Digiengage"
-      },
-      {
-       "type": "image",
-       "key": "leap-topic",
-       "r": 1.7778,
-       "w": 1600,
-       "h": 900,
-       "alt": "LEAP by Digiengage"
-      },
+      }
+     ],
+     "targets": "99",
+     "tm": "1.4",
+     "max": "999svh"
+    },
+    {
+     "items": [
       {
        "type": "image",
        "key": "leap-speaker",
@@ -137,21 +220,87 @@
       },
       {
        "type": "image",
-       "key": "leap-two-heads",
-       "r": 1.7758,
+       "key": "leap-speaker2",
+       "r": 1.7778,
        "w": 1600,
-       "h": 901,
+       "h": 900,
+       "sm": false,
        "alt": "LEAP by Digiengage"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.7",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
+   "h": "In motion",
+   "t": "Motorbikes, pop-ups and type that will not sit still. Teasers built to be watched before anyone asks what time it starts.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "video",
+       "key": "leap-speakers",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "video",
+       "key": "leap-reveal",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "video",
+       "key": "leap-promo",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      },
+      {
+       "type": "video",
+       "key": "leap-endframe",
+       "r": 0.5625,
+       "sm": false,
+       "alt": "LEAP by Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "1",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Wear it",
+   "t": "The shirt says it best.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "leap-shirt",
+       "r": 1.5,
+       "w": 1536,
+       "h": 1024,
+       "alt": "LEAP by Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
+    }
+   ]
   }
- ]
+ ],
+ "result": {
+  "h": "You know a LEAP poster when you see one",
+  "body": [
+   "Two editions in, LEAP has a personality that can carry any topic. When the next one comes, it gets a new outfit and keeps the same attitude."
+  ]
+ }
 }

@@ -4,23 +4,19 @@
  "featured": true,
  "title": "Gino",
  "subtitle": "World Jollof Day",
- "type": "Agency campaign",
- "label": "",
+ "headline": "Dressing the day one pot of jollof broke two world records",
  "note": "",
  "skin": {
   "bg": "#0B5A34",
   "ink": "#F7EBDD",
-  "ac": "#E8392B"
+  "ac": "#E8392B",
+  "aci": "#FFF4E6"
  },
  "tags": [
   "Campaign",
   "Motion"
  ],
- "credits": [
-  [
-   "Brand",
-   "Gino"
-  ],
+ "meta": [
   [
    "Client",
    "GBFoods"
@@ -32,6 +28,10 @@
   [
    "Role",
    "Art Direction, Design & Motion"
+  ],
+  [
+   "Year",
+   "2025"
   ]
  ],
  "cover": {
@@ -41,44 +41,83 @@
   "sm": false,
   "alt": "Gino — World Jollof Day"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "gino-wjd",
-     "r": 0.8,
-     "sm": false,
-     "alt": "Gino — World Jollof Day"
-    }
-   ]
-  }
- ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [
-    "Gino wanted the day branded. The whole event location had to be decorated, with materials for every product used in the launch."
-   ],
-   "rows": []
+   "type": "image",
+   "key": "gino-wjd-guest-1",
+   "r": 0.6303,
+   "w": 525,
+   "h": 833,
+   "alt": "Gino — World Jollof Day",
+   "cut": true
   },
   {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [
-    "Vibrance. Fun African patterns, and one look tying the online to the physical, so the prints and the posts felt like the same thing.",
-    "We wanted a space where people were comfortable standing and taking pictures."
-   ],
+   "type": "video",
+   "key": "gino-wjd",
+   "r": 0.8,
+   "sm": false,
+   "alt": "Gino — World Jollof Day"
+  },
+  {
+   "type": "image",
+   "key": "gino-billboard",
+   "r": 1.4995,
+   "w": 1600,
+   "h": 1067,
+   "alt": "Gino — World Jollof Day"
+  }
+ ],
+ "stats": [
+  [
+   "2",
+   "Guinness World Records"
+  ],
+  [
+   "No. 1",
+   "trending on X"
+  ],
+  [
+   "70K → 100K+",
+   "followers on the page"
+  ]
+ ],
+ "challenge": {
+  "h": "A world record needs a stage",
+  "media": {
+   "type": "image",
+   "key": "gino-wjd-festival",
+   "r": 2.011,
+   "w": 1283,
+   "h": 638,
+   "alt": "Gino — World Jollof Day"
+  },
+  "body": [
+   "On 12 September 2025, Gino and Hilda Baci set out to cook the largest serving of Nigerian-style jollof rice ever made. One giant pot. Thousands of people around it. Phones everywhere.",
+   "Gino wanted the day branded. The whole location had to be dressed, with materials for every product in the launch, and it had to look good from the front row and on a small screen."
+  ]
+ },
+ "approach": {
+  "h": "Make it a place people want a photo in",
+  "media": {
+   "type": "image",
+   "key": "gino-wjd-asun",
+   "r": 2.0157,
+   "w": 1409,
+   "h": 699,
+   "alt": "Gino — World Jollof Day"
+  },
+  "body": [
+   "The idea was vibrance. Fun African patterns, torn edges, and reds, greens and oranges loud enough to hold their own in a crowd.",
+   "Then we tied the online to the physical. The prints and the posts share one look, so it all feels like a single event. And if people felt comfortable enough to stand in front of it and take pictures, the branding was doing its job."
+  ]
+ },
+ "pull": "The banner behind you and the post on your phone came from the same party.",
+ "parts": [
+  {
+   "h": "On the ground",
+   "t": "Banners made to be stood in front of. I designed the materials that were printed and put up at the location, and people did exactly what we hoped they would.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "99",
-     "max": "80svh",
      "items": [
       {
        "type": "image",
@@ -86,7 +125,7 @@
        "r": 0.6303,
        "w": 525,
        "h": 833,
-       "alt": "Gino — World Jollof Day, guest posing with the printed banner",
+       "alt": "Gino — World Jollof Day",
        "cut": true
       },
       {
@@ -95,47 +134,21 @@
        "r": 0.666,
        "w": 624,
        "h": 937,
-       "alt": "Gino — World Jollof Day, guest posing with the printed banner",
+       "alt": "Gino — World Jollof Day",
        "cut": true
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh"
     }
    ]
   },
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [
-    "I created the physical materials that were printed for the location. Then I made most of the online promo that followed."
-   ],
+   "h": "On the feed",
+   "t": "When the record landed, the same world moved online. I made most of the promotional work that followed.",
    "rows": [
     {
-     "targets": "3",
-     "tm": "1.5",
-     "max": "80svh",
-     "items": [
-      {
-       "type": "image",
-       "key": "gino-wjd-festival",
-       "r": 2.011,
-       "w": 1283,
-       "h": 638,
-       "alt": "Gino — World Jollof Day, festival banner"
-      },
-      {
-       "type": "image",
-       "key": "gino-wjd-asun",
-       "r": 2.0157,
-       "w": 1409,
-       "h": 699,
-       "alt": "Gino — World Jollof Day, asun rice banner"
-      }
-     ]
-    },
-    {
-     "targets": "99",
-     "tm": "99",
-     "max": "80svh",
      "items": [
       {
        "type": "image",
@@ -143,14 +156,14 @@
        "r": 1.8987,
        "w": 1500,
        "h": 790,
-       "alt": "Gino — World Jollof Day, record banner"
+       "alt": "Gino — World Jollof Day"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     },
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
      "items": [
       {
        "type": "image",
@@ -168,17 +181,19 @@
        "h": 1067,
        "alt": "Gino — World Jollof Day"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     }
    ]
-  },
-  {
-   "id": "result",
-   "heading": "Result",
-   "body": [
-    "Hilda Baci and Gino broke two Guinness World Records. We were number 1 trending on X. The page grew from around 70,000 followers to over 100,000."
-   ],
-   "rows": []
   }
- ]
+ ],
+ "result": {
+  "h": "One pot, two records",
+  "body": [
+   "The 8,780kg pot took two Guinness World Records for Hilda Baci and Gino: the largest serving of Nigerian-style jollof rice, and the largest serving of rice, full stop.",
+   "We were number 1 trending on X, and Gino's page went from around 70,000 followers to more than 100,000."
+  ]
+ }
 }

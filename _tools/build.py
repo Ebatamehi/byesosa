@@ -1,7 +1,7 @@
 """Build every work page, the homepage Work section and /work/ from content/work/*.json.
 
 Usage:  python3 _tools/build.py
-Edit a project:  content/work/<slug>.json  (text goes in "intro" and each section's "body"; empty = hidden)
+Edit a project:  content/work/<slug>.json  (headline, challenge, approach, pull, parts, result)
 """
 import glob, html, json, os, re, subprocess
 
@@ -39,38 +39,38 @@ def paras(ps):
     return ''.join(f'<p>{E(p)}</p>' for p in ps)
 
 def skin_style(p):
-    s = p['skin']; return f'--s-bg:{s["bg"]};--s-ink:{s["ink"]};--s-ac:{s["ac"]}'
+    s = p['skin']; return f'--s-bg:{s["bg"]};--s-ink:{s["ink"]};--s-ac:{s["ac"]};--s-aci:{s["aci"]}'
 
 def title_html(p):
     return E(p['title']) + (f'<span>{E(p["subtitle"])}</span>' if p['subtitle'] else '')
 
-def case_main(p, nxt, doodle):
+def case_main(p, nxt):
+    """Case study flow: header, hero, challenge, approach, pull line, the work in parts, result, up next."""
     pre = '../../'
-    head = '<header class="slate-block">'
-    if p['type']: head += f'<p class="mono slate-type">{E(p["type"])}</p>'
-    head += f'<h1 class="case-title">{title_html(p)}</h1>'
-    if p['note']: head += f'<p class="mono">{E(p["note"])}</p>'
-    if p['credits']: head += credits(p['credits'])
-    if p['label']: head += f'<p class="mono case-label">{E(p["label"])}</p>'
-    head += (doodle if p['credits'] else '') + '</header>'
-    body = head
-    if p['hero']: body += f'<div class="case-hero">{rows(p["hero"], pre)}</div>'
-    if p['intro']: body += f'<section class="case-intro">{paras(p["intro"])}</section>'
-    for s in p['sections']:
-        if p['slug'] == 'decks':
-            body += (f'<section class="case-gallery deck" id="{s["id"]}"><p class="mono slate-type">{E(s["kicker"])}</p>'
-                     f'<h2 class="deck-name">{E(s["heading"])}</h2>{credits(s["credits"])}'
-                     + (f'<div class="deck-body">{paras(s["body"])}</div>' if s['body'] else '')
-                     + rows(s['rows'], pre) + '</section>')
-            continue
-        if s['body']:
-            body += (f'<section class="chapter" id="{s["id"]}"><h2 class="chapter-big">{E(s["heading"])}</h2>'
-                     f'<div class="chapter-body">{paras(s["body"])}</div></section>')
-        if s['rows']:
-            body += f'<div class="case-gallery">{rows(s["rows"], pre)}</div>'
-    body += (f'<a class="upnext" href="{pre}work/{nxt["slug"]}/index.html"><span class="mono">Up next</span>'
-             f'<span class="upnext-t">{title_html(nxt)}</span>{UPNEXT_ARROW}</a>')
-    return f'<main id="top"><article class="case" style="{skin_style(p)}">{body}</article></main>'
+    fig = lambda it, cls='': (f'<div class="cs-pic {cls}" style="--r:{it["r"]}' + (f';background:{it["bg"]}' if it.get('bg') else '') + '">'
+                              + media(it, pre, 'media fill real' + (' contain' if it.get('fit') or it.get('cut') else '')) + '</div>')
+    nav = [('intro', 'Intro'), ('challenge', 'Challenge'), ('approach', 'Approach'), ('work', 'Work')] + ([('result', 'Result')] if p['result'] else [])
+    h = (f'<header class="cs-head" id="intro"><p class="cs-name">{title_html(p)}</p><h1 class="cs-headline">{E(p["headline"])}</h1>'
+         + (f'<p class="mono cs-note">{E(p["note"])}</p>' if p['note'] else '')
+         + '<dl class="cs-meta">' + ''.join(f'<div><dt class="mono">{E(k)}</dt><dd>{E(v)}</dd></div>' for k, v in p['meta']) + '</dl></header>')
+    h += '<nav class="cs-nav mono" aria-label="Chapters"><div>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in nav) + '</div></nav>'
+    h += (f'<div class="cs-hero n{len(p["hero"])}"><div class="cs-stack">' + ''.join(fig(i) for i in p['hero']) + '</div>'
+          + ('<ul class="cs-stats">' + ''.join(f'<li><b>{E(n)}</b><span>{E(t)}</span></li>' for n, t in p['stats']) + '</ul>' if p['stats'] else '') + '</div>')
+    def chapter(key, label, c, flip):
+        cols = ''.join(f'<p>{E(t)}</p>' for t in c['body'])
+        return (f'<section class="cs-ch{" flip" if flip else ""}" id="{key}"><div class="cs-split"><div class="cs-say"><h2>{E(c["h"])}</h2><p class="cs-label">{label}</p></div>'
+                + fig(c['media'], 'cs-side') + f'</div><div class="cs-copy">{cols}</div></section>')
+    h += chapter('challenge', 'The challenge', p['challenge'], False) + chapter('approach', 'The approach', p['approach'], True)
+    if p['pull']: h += f'<section class="cs-pull"><p>{E(p["pull"])}</p></section>'
+    h += '<div id="work">'
+    for i, w in enumerate(p['parts'], 1):
+        h += (f'<section class="cs-part"><div class="cs-part-head"><span class="mono">{i:02d}</span><h3>{E(w["h"])}</h3><p>{E(w["t"])}</p></div>{rows(w["rows"], pre)}</section>')
+    h += '</div>'
+    if p['result']:
+        h += (f'<section class="cs-end" id="result"><p class="cs-label">The result</p><h2>{E(p["result"]["h"])}</h2><div class="cs-copy">' + ''.join(f'<p>{E(t)}</p>' for t in p['result']['body']) + '</div></section>')
+    h += (f'<a class="upnext" href="{pre}work/{nxt["slug"]}/index.html"><span class="mono">Up next</span>'
+          f'<span class="upnext-t">{title_html(nxt)}</span>{UPNEXT_ARROW}</a>')
+    return f'<main id="top"><article class="case cs" style="{skin_style(p)}">{h}</article></main>'
 
 def tile(p, pre):
     """One project on the work wall: the work itself, uncropped, with a tilted name sticker."""
@@ -139,7 +139,7 @@ def build():
         nxt = ps[(i + 1) % len(ps)]
         page = shell.replace('{{TITLE}}', E(p['title'] + (' — ' + p['subtitle'] if p['subtitle'] else '')))
         page = page.replace('{{BODYSTYLE}}', f'--skin-bg:{p["skin"]["bg"]};--skin-ink:{p["skin"]["ink"]};--skin-ac:{p["skin"]["ac"]}')
-        page = page.replace('{{MAIN}}', case_main(p, nxt, DOODLE))
+        page = page.replace('{{MAIN}}', case_main(p, nxt))
         os.makedirs(f'work/{p["slug"]}', exist_ok=True)
         open(f'work/{p["slug"]}/index.html', 'w', encoding='utf-8').write(page)
     # homepage: featured covers
@@ -158,7 +158,6 @@ def build():
     subprocess.run(['python3', '_tools/bust.py'], check=True, stdout=subprocess.DEVNULL)
     print('built', len(ps), 'projects')
 
-DOODLE = open('_tools/doodle.svg', encoding='utf-8').read() if os.path.exists('_tools/doodle.svg') else ''
 UPNEXT_ARROW = open('_tools/upnext-arrow.svg', encoding='utf-8').read() if os.path.exists('_tools/upnext-arrow.svg') else ''
 
 if __name__ == '__main__':

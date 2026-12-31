@@ -4,23 +4,19 @@
  "featured": true,
  "title": "Gino",
  "subtitle": "Pop-Up Party",
- "type": "Agency campaign · five cities",
- "label": "",
+ "headline": "Five cities, five looks, one very spicy party",
  "note": "",
  "skin": {
   "bg": "#0B5A34",
   "ink": "#F7EBDD",
-  "ac": "#F6B48F"
+  "ac": "#F6B48F",
+  "aci": "#0B5A34"
  },
  "tags": [
   "Campaign",
   "Motion"
  ],
- "credits": [
-  [
-   "Brand",
-   "Gino"
-  ],
+ "meta": [
   [
    "Client",
    "GBFoods"
@@ -32,6 +28,10 @@
   [
    "Role",
    "Art Direction, Design & Motion"
+  ],
+  [
+   "Year",
+   "2026"
   ]
  ],
  "cover": {
@@ -41,68 +41,80 @@
   "sm": false,
   "alt": "Gino — Pop-Up Party"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "gino-popup",
-     "r": 0.5625,
-     "sm": false,
-     "alt": "Gino — Pop-Up Party"
-    }
-   ]
-  }
- ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [
-    "Gino was launching its spices, Red Hot Pepper, Curry and Thyme, under one line: No Spice, No Vibe. The pop-up party was the way in."
-   ],
-   "rows": [
-    {
-     "targets": "99",
-     "tm": "99",
-     "max": "80svh",
-     "items": [
-      {
-       "type": "image",
-       "key": "gino-nospice",
-       "r": 0.8,
-       "w": 1280,
-       "h": 1600,
-       "alt": "Gino — Pop-Up Party"
-      },
-      {
-       "type": "image",
-       "key": "gino-nospice-2",
-       "r": 0.8,
-       "w": 1280,
-       "h": 1600,
-       "alt": "Gino — Pop-Up Party"
-      }
-     ]
-    }
-   ]
+   "type": "image",
+   "key": "gino-popup-enugu",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "Gino — Pop-Up Party"
   },
   {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [
-    "Go to different places in Nigeria and throw a proper festival. A day of food and a day of fashion.",
-    "Each city got its own look, tied directly to its landmarks, down to the wordmark and the typography."
-   ],
+   "type": "video",
+   "key": "gino-popup",
+   "r": 0.5625,
+   "sm": false,
+   "alt": "Gino — Pop-Up Party"
+  },
+  {
+   "type": "image",
+   "key": "gino-popup-crowd",
+   "r": 1.0,
+   "w": 1080,
+   "h": 1080,
+   "alt": "Gino — Pop-Up Party"
+  }
+ ],
+ "stats": [
+  [
+   "5",
+   "cities"
+  ],
+  [
+   "0 → 1,800",
+   "followers in a week, for the Lagos launch"
+  ]
+ ],
+ "challenge": {
+  "h": "Spice doesn't sell itself on a shelf",
+  "media": {
+   "type": "image",
+   "key": "gino-nospice",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "Gino — Pop-Up Party"
+  },
+  "body": [
+   "Gino was launching its spices: Red Hot Pepper, Curry and Thyme. There was a line, No Spice, No Vibe, and it needed somewhere to live beyond a post.",
+   "So the launch became a festival. Go to different places in Nigeria, make it a day of food and a day of fashion, and let people meet the range in person."
+  ]
+ },
+ "approach": {
+  "h": "Lagos shouldn't look like Enugu",
+  "media": {
+   "type": "image",
+   "key": "gino-popup-wm-jos",
+   "r": 1.5469,
+   "w": 495,
+   "h": 320,
+   "alt": "Gino — Pop-Up Party",
+   "fit": "contain",
+   "bg": "#F6D27C"
+  },
+  "body": [
+   "One party, but never the same party twice. Each city got a look of its own, tied directly to its landmarks, all the way down to the wordmark and the typography.",
+   "The system underneath stays the same, so whichever city you were in, you knew it was Gino."
+  ]
+ },
+ "pull": "Every city got its own name in lights.",
+ "parts": [
+  {
+   "h": "The city names",
+   "t": "Abuja carries its domes and city gate. Enugu is cut from dark rock and woven cloth. Jos has its rocks and pine trees. Port Harcourt gets waves, leaves and pipework.",
    "rows": [
     {
-     "targets": "6|4",
-     "tm": "1",
-     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -110,7 +122,7 @@
        "r": 3.5,
        "w": 560,
        "h": 160,
-       "alt": "Gino — Pop-Up Party, Abuja wordmark"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -118,7 +130,7 @@
        "r": 3.2896,
        "w": 602,
        "h": 183,
-       "alt": "Gino — Pop-Up Party, Enugu wordmark"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -126,7 +138,7 @@
        "r": 1.5469,
        "w": 495,
        "h": 320,
-       "alt": "Gino — Pop-Up Party, Jos wordmark"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -134,23 +146,20 @@
        "r": 2.907,
        "w": 750,
        "h": 258,
-       "alt": "Gino — Pop-Up Party, Port Harcourt wordmark"
+       "alt": "Gino — Pop-Up Party"
       }
-     ]
+     ],
+     "targets": "6|4",
+     "tm": "1",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [
-    "I made everything that went out for the pop-up party, from beginning to end. The No Spice, No Vibe logo, the concepts and the look of each city. It was printed on T-shirts and event branding, and it promoted the party on social media."
-   ],
+   "h": "The invitation",
+   "t": "One poster system, recut for every stop. Food, fashion, movie tickets and prizes, with the city always front and centre.",
    "rows": [
     {
-     "targets": "3.9",
-     "tm": "0.7|1.5|1.5",
-     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -192,12 +201,18 @@
        "h": 1600,
        "alt": "Gino — Pop-Up Party"
       }
-     ]
-    },
+     ],
+     "targets": "3.9",
+     "tm": "0.7|1.5|1.5",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "The dress code",
+   "t": "Every stop had a spice-themed fashion show. For those posters the palette goes dark and dresses up in red, green and mustard.",
+   "rows": [
     {
-     "targets": "99",
-     "tm": "1.5",
-     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -205,7 +220,7 @@
        "r": 0.8,
        "w": 1280,
        "h": 1600,
-       "alt": "Gino — Pop-Up Party, Abuja fashion poster"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -213,7 +228,7 @@
        "r": 0.8,
        "w": 1280,
        "h": 1600,
-       "alt": "Gino — Pop-Up Party, Enugu fashion poster"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -221,7 +236,7 @@
        "r": 0.8,
        "w": 1280,
        "h": 1600,
-       "alt": "Gino — Pop-Up Party, Jos fashion poster"
+       "alt": "Gino — Pop-Up Party"
       },
       {
        "type": "image",
@@ -229,72 +244,57 @@
        "r": 0.8,
        "w": 1280,
        "h": 1600,
-       "alt": "Gino — Pop-Up Party, Port Harcourt fashion poster"
-      }
-     ]
-    },
-    {
-     "targets": "99",
-     "tm": "99",
-     "max": "999svh",
-     "items": [
-      {
-       "type": "image",
-       "key": "gino-popup-wide",
-       "r": 4.0,
-       "w": 1600,
-       "h": 400,
        "alt": "Gino — Pop-Up Party"
       }
-     ]
-    },
-    {
+     ],
      "targets": "99",
-     "tm": "99",
-     "max": "80svh",
-     "items": [
-      {
-       "type": "image",
-       "key": "gino-popup-tees",
-       "r": 1.0,
-       "w": 1080,
-       "h": 1080,
-       "alt": "Gino — Pop-Up Party, the team in printed event T-shirts"
-      },
-      {
-       "type": "image",
-       "key": "gino-popup-crowd",
-       "r": 1.0,
-       "w": 1080,
-       "h": 1080,
-       "alt": "Gino — Pop-Up Party, dancing at the event"
-      }
-     ]
+     "tm": "1.5",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "result",
-   "heading": "Result",
-   "body": [
-    "The turnout was massive. For the Lagos launch alone, the page went from 0 to 1,800 followers in a week."
-   ],
+   "h": "No Spice, No Vibe",
+   "t": "I made the logo for the campaign line, then took it from the poster to the T-shirt.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "99",
-     "max": "80svh",
      "items": [
+      {
+       "type": "image",
+       "key": "gino-nospice-2",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "alt": "Gino — Pop-Up Party"
+      },
       {
        "type": "video",
        "key": "gino-spice",
        "r": 0.5625,
        "sm": false,
        "alt": "Gino — Pop-Up Party"
+      },
+      {
+       "type": "image",
+       "key": "gino-popup-tees",
+       "r": 1.0,
+       "w": 1080,
+       "h": 1080,
+       "alt": "Gino — Pop-Up Party"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.3|0.9",
+     "max": "999svh"
     }
    ]
   }
- ]
+ ],
+ "result": {
+  "h": "The people came hungry",
+  "body": [
+   "The turnout was massive. For the Lagos launch alone, the page went from zero to 1,800 followers in the space of a week.",
+   "The logo, the concepts, the city looks, the T-shirts, the event branding and the social posts: everything that went out for this party, I made from beginning to end."
+  ]
+ }
 }

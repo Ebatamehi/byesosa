@@ -4,23 +4,19 @@
  "featured": true,
  "title": "BAMA",
  "subtitle": "",
- "type": "Agency campaigns",
- "label": "",
+ "headline": "Keeping BAMA looking Bamaliciously good, all year round",
  "note": "",
  "skin": {
   "bg": "#1C3FA3",
   "ink": "#FFF6E8",
-  "ac": "#F59BC0"
+  "ac": "#F59BC0",
+  "aci": "#1C3FA3"
  },
  "tags": [
   "Campaign",
   "Motion"
  ],
- "credits": [
-  [
-   "Brand",
-   "BAMA"
-  ],
+ "meta": [
   [
    "Client",
    "GBFoods"
@@ -28,6 +24,14 @@
   [
    "Agency",
    "Digiengage"
+  ],
+  [
+   "Role",
+   "Design, Motion & Creative Support"
+  ],
+  [
+   "Year",
+   "2026"
   ]
  ],
  "cover": {
@@ -37,49 +41,69 @@
   "sm": true,
   "alt": "BAMA"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "bama",
-     "r": 1.7778,
-     "sm": true,
-     "alt": "BAMA"
-    }
-   ]
+   "type": "image",
+   "key": "bama-aol",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "BAMA"
+  },
+  {
+   "type": "video",
+   "key": "bama",
+   "r": 1.7778,
+   "sm": true,
+   "alt": "BAMA"
+  },
+  {
+   "type": "image",
+   "key": "bama-shawarma",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "BAMA"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [
-    "We were in charge of BAMA's social media for the year, plus its digital marketing and promotion."
-   ],
-   "rows": []
+ "stats": [],
+ "challenge": {
+  "h": "One jar, a whole year of reasons to look",
+  "media": {
+   "type": "image",
+   "key": "bama-tbp",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "alt": "BAMA"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "We were in charge of BAMA's social media for the year, along with its digital marketing and promotion. Everyone already knows the jar. The work was giving them a new reason to look at it.",
+   "Valentine's Day, a football cup, a shawarma festival, a picnic. Each one wanted its own mood, and all of them had to be BAMA."
+  ]
+ },
+ "approach": {
+  "h": "Let the jar be the star",
+  "media": {
+   "type": "image",
+   "key": "bama-unitecol",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "BAMA"
   },
+  "body": [
+   "I worked on how the brand looked in digital and in print. The jars stay big, the food looks good enough to steal, and the blue, pink, red and yellow stay loud.",
+   "With that fixed, each campaign is free to dress up in its own way."
+  ]
+ },
+ "pull": "New outfit every campaign. Same BAMA.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [
-    "I worked on how the brand looked in digital and in print, with social media creatives all through the year."
-   ],
+   "h": "Make your love a work of art",
+   "t": "For Valentine's, people turned their love stories into food art. The campaign got hearts, ribbons and a lot of red.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "0.7|1.5",
-     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -103,28 +127,20 @@
        "r": 0.8,
        "w": 1280,
        "h": 1600,
-       "alt": "BAMA, Art of Love challenge"
-      }
-     ]
-    },
-    {
-     "targets": "99",
-     "tm": "99",
-     "max": "999svh",
-     "items": [
-      {
-       "type": "video",
-       "key": "bama-pink",
-       "r": 1.7778,
-       "sm": true,
        "alt": "BAMA"
       }
-     ]
-    },
-    {
+     ],
      "targets": "99",
      "tm": "0.7|1.5",
-     "max": "999svh",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Out in the world",
+   "t": "Event posters for the feed, and banners and media walls for the ground.",
+   "rows": [
+    {
      "items": [
       {
        "type": "image",
@@ -150,12 +166,12 @@
        "h": 1600,
        "alt": "BAMA"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "0.7|1.5",
+     "max": "999svh"
     },
     {
-     "targets": "99",
-     "tm": "1.3",
-     "max": "999svh",
      "items": [
       {
        "type": "image",
@@ -163,7 +179,7 @@
        "r": 1.3672,
        "w": 1400,
        "h": 1024,
-       "alt": "BAMA banner at Naija Shawarma Festival"
+       "alt": "BAMA"
       },
       {
        "type": "image",
@@ -173,29 +189,58 @@
        "h": 1024,
        "alt": "BAMA"
       }
-     ]
-    },
+     ],
+     "targets": "99",
+     "tm": "1.3",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Bamaliciously good",
+   "t": "The line, animated. Letters, jars and sachets all tumble into place.",
+   "rows": [
     {
+     "items": [
+      {
+       "type": "video",
+       "key": "bama-pink",
+       "r": 1.7778,
+       "sm": true,
+       "alt": "BAMA"
+      }
+     ],
      "targets": "99",
      "tm": "99",
-     "max": "90svh",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "We do mayo better",
+   "t": "A notebook, some markers and a jar at the end. Hand-drawn lettering that builds one page at a time.",
+   "rows": [
+    {
      "items": [
       {
        "type": "video",
        "key": "bama-mayo",
        "r": 0.5625,
        "sm": false,
-       "alt": "BAMA, We do Mayo Better"
+       "alt": "BAMA"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "88svh"
     }
    ]
-  },
-  {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
   }
- ]
+ ],
+ "result": {
+  "h": "Any occasion, still BAMA",
+  "body": [
+   "From a love challenge to a football pitch, you can tell who's talking before you read the logo."
+  ]
+ }
 }

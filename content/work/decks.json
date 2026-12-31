@@ -4,78 +4,117 @@
  "featured": true,
  "title": "Decks",
  "subtitle": "",
- "type": "",
- "label": "",
- "note": "Strategy by the agency team.",
+ "headline": "Slides people look up from their phones for",
+ "note": "Strategy by the agency team. Body text is hidden on purpose.",
  "skin": {
-  "bg": "#1f3d2e",
-  "ink": "#f2e8d5",
-  "ac": "#c9a24b"
+  "bg": "#2A1463",
+  "ink": "#FFFFFF",
+  "ac": "#FFB02E",
+  "aci": "#2A1463"
  },
  "tags": [
   "Decks"
  ],
- "credits": [],
+ "meta": [
+  [
+   "Agency",
+   "Digiengage, Bluebird Communications"
+  ],
+  [
+   "Role",
+   "Deck Design & Illustration"
+  ],
+  [
+   "Year",
+   "2026"
+  ]
+ ],
  "cover": {
   "type": "video",
   "key": "deck-culture",
   "r": 1.7778,
   "sm": false,
-  "alt": "Culture as a Growth Strategy"
+  "alt": "Decks"
  },
- "intro": [],
- "hero": [],
- "sections": [
+ "hero": [
   {
-   "id": "culture",
-   "kicker": "2026",
-   "heading": "Culture as a Growth Strategy",
-   "body": [],
-   "credits": [
-    [
-     "Brand",
-     "LEAP by Digiengage"
-    ],
-    [
-     "Role",
-     "Deck design & illustration"
-    ]
-   ],
+   "type": "video",
+   "key": "deck-culture",
+   "r": 1.7778,
+   "sm": false,
+   "alt": "Decks"
+  },
+  {
+   "type": "image",
+   "key": "deck-otherside-1",
+   "r": 1.7778,
+   "w": 1600,
+   "h": 900,
+   "alt": "Decks"
+  }
+ ],
+ "stats": [],
+ "challenge": {
+  "h": "Good ideas die on bad slides",
+  "media": {
+   "type": "image",
+   "key": "deck-walter-19",
+   "r": 1.7778,
+   "w": 1600,
+   "h": 900,
+   "alt": "Decks",
+   "fit": "contain",
+   "bg": "#FFFFFF"
+  },
+  "body": [
+   "A deck is often the first time anyone sees an idea. If the slides are hard to look at, the thinking doesn't get a fair hearing.",
+   "The strategy here belongs to the agency's strategists. My job was to give it a room worth standing in."
+  ]
+ },
+ "approach": {
+  "h": "Every deck gets a world",
+  "media": {
+   "type": "image",
+   "key": "deck-culture-6",
+   "r": 1.7778,
+   "w": 1600,
+   "h": 900,
+   "alt": "Decks"
+  },
+  "body": [
+   "No master template with a new logo dropped in. The topic decides the look: collage for culture, darkness for a film, clean structure for a company turning 30.",
+   "Once the world is set, it has to hold, whether the deck is 18 pages or 168."
+  ]
+ },
+ "pull": "18 pages or 168. The world has to hold.",
+ "parts": [
+  {
+   "h": "Culture as a Growth Strategy",
+   "t": "A LEAP talk, 18 slides. I designed the deck and made the collage illustrations.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "99",
-     "max": "84svh",
      "items": [
       {
        "type": "video",
        "key": "deck-culture",
        "r": 1.7778,
        "sm": false,
-       "alt": "Culture as a Growth Strategy"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     },
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "60svh",
      "items": [
-      {
-       "type": "image",
-       "key": "deck-culture-1",
-       "r": 1.7778,
-       "w": 1600,
-       "h": 900,
-       "alt": "Culture as a Growth Strategy"
-      },
       {
        "type": "image",
        "key": "deck-culture-6",
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "Culture as a Growth Strategy"
+       "alt": "Decks"
       },
       {
        "type": "image",
@@ -83,62 +122,42 @@
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "Culture as a Growth Strategy"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.7",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "otherside",
-   "kicker": "2026",
-   "heading": "The Other Side of the Bridge",
-   "body": [],
-   "credits": [
-    [
-     "Agency",
-     "Digiengage"
-    ],
-    [
-     "Role",
-     "Deck design"
-    ]
-   ],
+   "h": "The Other Side of the Bridge",
+   "t": "A film marketing plan for Digiengage, 21 slides. Dark, cracked and quiet, so the title does the haunting.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "99",
-     "max": "84svh",
      "items": [
       {
        "type": "video",
        "key": "deck-otherside",
        "r": 1.7778,
        "sm": false,
-       "alt": "The Other Side of the Bridge"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     },
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "60svh",
      "items": [
-      {
-       "type": "image",
-       "key": "deck-otherside-1",
-       "r": 1.7778,
-       "w": 1600,
-       "h": 900,
-       "alt": "The Other Side of the Bridge"
-      },
       {
        "type": "image",
        "key": "deck-otherside-6",
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "The Other Side of the Bridge"
+       "alt": "Decks"
       },
       {
        "type": "image",
@@ -146,62 +165,42 @@
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "The Other Side of the Bridge"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.7",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "walter",
-   "kicker": "2026",
-   "heading": "Waltersmith @ 30",
-   "body": [],
-   "credits": [
-    [
-     "Agency",
-     "Bluebird Communications"
-    ],
-    [
-     "Role",
-     "Deck design"
-    ]
-   ],
+   "h": "Waltersmith @ 30",
+   "t": "A proposal for Bluebird Communications, 168 slides. One orange and white system, from the cover to the last page.",
    "rows": [
     {
-     "targets": "99",
-     "tm": "99",
-     "max": "84svh",
      "items": [
       {
        "type": "video",
        "key": "deck-walter",
        "r": 1.7778,
        "sm": false,
-       "alt": "Waltersmith @ 30"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
     },
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "60svh",
      "items": [
-      {
-       "type": "image",
-       "key": "deck-walter-19",
-       "r": 1.7778,
-       "w": 1600,
-       "h": 900,
-       "alt": "Waltersmith @ 30"
-      },
       {
        "type": "image",
        "key": "deck-walter-44",
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "Waltersmith @ 30"
+       "alt": "Decks"
       },
       {
        "type": "image",
@@ -209,7 +208,7 @@
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "Waltersmith @ 30"
+       "alt": "Decks"
       },
       {
        "type": "image",
@@ -217,11 +216,15 @@
        "r": 1.7778,
        "w": 1600,
        "h": 900,
-       "alt": "Waltersmith @ 30"
+       "alt": "Decks"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.7|3",
+     "max": "999svh"
     }
    ]
   }
- ]
+ ],
+ "result": null
 }

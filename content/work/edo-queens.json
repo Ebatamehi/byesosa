@@ -4,23 +4,31 @@
  "featured": false,
  "title": "Edo Queens FC",
  "subtitle": "",
- "type": "Self-initiated concept",
- "label": "Self-initiated concept · not affiliated with the club",
- "note": "",
+ "headline": "What if a football club dressed like royalty?",
+ "note": "Self-initiated concept. Not affiliated with the club.",
  "skin": {
   "bg": "#7A1417",
   "ink": "#F4E6D0",
-  "ac": "#D6A531"
+  "ac": "#D6A531",
+  "aci": "#7A1417"
  },
  "tags": [
   "Identity",
   "Campaign",
   "Motion"
  ],
- "credits": [
+ "meta": [
   [
-   "Brand",
-   "Edo Queens FC"
+   "Type",
+   "Concept project"
+  ],
+  [
+   "Role",
+   "Creative Direction, Identity & Motion"
+  ],
+  [
+   "Year",
+   "2025"
   ]
  ],
  "cover": {
@@ -30,47 +38,193 @@
   "sm": false,
   "alt": "Edo Queens FC"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
+   "type": "image",
+   "key": "edo-6",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "sm": false,
+   "alt": "Edo Queens FC"
+  },
+  {
+   "type": "video",
+   "key": "edo",
+   "r": 0.8,
+   "sm": false,
+   "alt": "Edo Queens FC"
+  },
+  {
+   "type": "image",
+   "key": "edo-1",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "sm": false,
+   "alt": "Edo Queens FC"
+  }
+ ],
+ "stats": [],
+ "challenge": {
+  "h": "A crown needs a better crest",
+  "media": {
+   "type": "image",
+   "key": "edo-1",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "sm": false,
+   "alt": "Edo Queens FC"
+  },
+  "body": [
+   "Edo has one of the richest visual histories anywhere, and a women's football team called the Queens. I wanted to see what would happen if the club's identity took that name seriously.",
+   "Nobody briefed it. I set myself the project."
+  ]
+ },
+ "approach": {
+  "h": "Put Queen Idia on the chest",
+  "media": {
+   "type": "image",
+   "key": "edo-3",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "sm": false,
+   "alt": "Edo Queens FC"
+  },
+  "body": [
+   "The crest starts with the Queen Idia mask, for strength, resilience and Edo's heritage. The Edo State flag brings the colour and the pride.",
+   "From there it's one language: deep red, gold and green, a royal serif, and patterns that run from the shirt to the scoreline."
+  ]
+ },
+ "pull": "Royalty is earned. And worn boldly.",
+ "parts": [
+  {
+   "h": "The crest",
+   "t": "Drawn to work as a full badge, a stripped-back mark and a single face.",
+   "rows": [
     {
-     "type": "video",
-     "key": "edo",
-     "r": 0.8,
-     "sm": false,
-     "alt": "Edo Queens FC"
+     "items": [
+      {
+       "type": "video",
+       "key": "edo-crest",
+       "r": 0.8007,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      },
+      {
+       "type": "image",
+       "key": "edo-4",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "88svh"
+    }
+   ]
+  },
+  {
+   "h": "The kit",
+   "t": "The pattern lives in the fabric and the crest sits over the heart.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "video",
+       "key": "edo-kit",
+       "r": 0.8007,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      },
+      {
+       "type": "image",
+       "key": "edo-6",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "88svh"
+    }
+   ]
+  },
+  {
+   "h": "Matchday",
+   "t": "Line-ups, full-time scores and the feed, all from the same system. The fixtures are imagined.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "edo-7",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      },
+      {
+       "type": "image",
+       "key": "edo-9",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      },
+      {
+       "type": "image",
+       "key": "edo-8",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      }
+     ],
+     "targets": "99",
+     "tm": "1.5|0.7",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "The ring",
+   "t": "Because a queen should have one.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "edo-10",
+       "r": 0.8,
+       "w": 1280,
+       "h": 1600,
+       "sm": false,
+       "alt": "Edo Queens FC"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "84svh"
     }
    ]
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
-  },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
-  },
-  {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
-   "rows": []
-  },
-  {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
-  }
- ]
+ "result": {
+  "h": "Long live the Queens",
+  "body": [
+   "A complete club world, from the crest to the scoreline."
+  ]
+ }
 }

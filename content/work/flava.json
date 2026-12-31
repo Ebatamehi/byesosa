@@ -4,21 +4,29 @@
  "featured": false,
  "title": "Flava by Yinda",
  "subtitle": "",
- "type": "Freelance identity · In progress",
- "label": "",
+ "headline": "From Yinda's Grubhouse to Flava: a name you can taste",
  "note": "",
  "skin": {
-  "bg": "#5A3A22",
-  "ink": "#F2E8D5",
-  "ac": "#C2603D"
+  "bg": "#0B0B0B",
+  "ink": "#F7F3E8",
+  "ac": "#D9A93F",
+  "aci": "#0B0B0B"
  },
  "tags": [
   "Identity"
  ],
- "credits": [
+ "meta": [
   [
-   "Brand",
+   "Client",
    "Flava by Yinda"
+  ],
+  [
+   "Role",
+   "Brand Identity"
+  ],
+  [
+   "Year",
+   "2026, in progress"
   ]
  ],
  "cover": {
@@ -29,47 +37,200 @@
   "h": 1448,
   "alt": "Flava by Yinda"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "image",
-     "key": "flava",
-     "r": 0.75,
-     "w": 1086,
-     "h": 1448,
-     "alt": "Flava by Yinda"
-    }
-   ]
+   "type": "image",
+   "key": "flava-b",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "alt": "Flava by Yinda"
+  },
+  {
+   "type": "image",
+   "key": "flava-logo",
+   "r": 1.0,
+   "w": 1080,
+   "h": 1080,
+   "alt": "Flava by Yinda"
+  },
+  {
+   "type": "image",
+   "key": "flava",
+   "r": 0.75,
+   "w": 1086,
+   "h": 1448,
+   "alt": "Flava by Yinda"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
+ "stats": [],
+ "challenge": {
+  "h": "The food had outgrown the logo",
+  "media": {
+   "type": "image",
+   "key": "flava-b",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "alt": "Flava by Yinda"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "Flava by Yinda is a personal, contemporary food brand with Caribbean and Nigerian roots. It started life as Yinda's Grubhouse.",
+   "The old identity said food and hospitality clearly enough, but it mixed several elements, type styles and effects, and it was hard to recognise once it got small."
+  ]
+ },
+ "approach": {
+  "h": "Sign it, then add a fork",
+  "media": {
+   "type": "image",
+   "key": "flava-logo",
+   "r": 1.0,
+   "w": 1080,
+   "h": 1080,
+   "alt": "Flava by Yinda"
   },
+  "body": [
+   "I took four routes to the table, from a bold wordmark to a round stamp. The final mark moves like a signature, because the brand is a person, and the top of the F ends in a fork.",
+   "Black and gold stay from where the brand began. Everything around them got simpler."
+  ]
+ },
+ "pull": "Signed like a name. Finished with a fork.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
+   "h": "Four routes",
+   "t": "Each option shown in its own colours, with a small mark to match.",
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
      "items": [
+      {
+       "type": "image",
+       "key": "flava-o4",
+       "r": 1.7769,
+       "w": 1521,
+       "h": 856,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-o6",
+       "r": 1.7769,
+       "w": 1521,
+       "h": 856,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-o8",
+       "r": 1.7769,
+       "w": 1521,
+       "h": 856,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-o10",
+       "r": 1.7769,
+       "w": 1521,
+       "h": 856,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      }
+     ],
+     "targets": "3",
+     "tm": "1.7",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "The system",
+   "t": "A wordmark, a monogram, a badge, and a gold ribbon that ties the whole brand together.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "flava-g3",
+       "r": 1.6011,
+       "w": 1521,
+       "h": 950,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-g8",
+       "r": 1.6011,
+       "w": 1521,
+       "h": 950,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      }
+     ],
+     "targets": "99",
+     "tm": "1.5",
+     "max": "999svh"
+    },
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "flava-g11",
+       "r": 1.6011,
+       "w": 1521,
+       "h": 950,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
+    },
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "flava-g14",
+       "r": 1.6011,
+       "w": 1521,
+       "h": 950,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      },
+      {
+       "type": "image",
+       "key": "flava-g15",
+       "r": 1.6011,
+       "w": 1521,
+       "h": 950,
+       "sm": false,
+       "alt": "Flava by Yinda"
+      }
+     ],
+     "targets": "99",
+     "tm": "1.5",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Two Roots, One Table",
+   "t": "The first outing for the new look: an invitation to eat.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "flava",
+       "r": 0.75,
+       "w": 1086,
+       "h": 1448,
+       "alt": "Flava by Yinda"
+      },
       {
        "type": "image",
        "key": "flava-b",
@@ -77,24 +238,19 @@
        "w": 1080,
        "h": 1440,
        "alt": "Flava by Yinda"
-      },
-      {
-       "type": "image",
-       "key": "flava-logo",
-       "r": 1.0,
-       "w": 1080,
-       "h": 1080,
-       "alt": "Flava by Yinda"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "88svh"
     }
    ]
-  },
-  {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
   }
- ]
+ ],
+ "result": {
+  "h": "Still cooking",
+  "body": [
+   "The identity is out in the world and the brand is still growing. More to come."
+  ]
+ }
 }

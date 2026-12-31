@@ -4,23 +4,19 @@
  "featured": false,
  "title": "Gino",
  "subtitle": "New Pack",
- "type": "Agency campaign · new pack and fortification",
- "label": "",
+ "headline": "New pack, same Gino magic",
  "note": "",
  "skin": {
   "bg": "#B3141B",
   "ink": "#FFF4E2",
-  "ac": "#F6B48F"
+  "ac": "#F6B48F",
+  "aci": "#7A0C10"
  },
  "tags": [
   "Campaign",
   "Motion"
  ],
- "credits": [
-  [
-   "Brand",
-   "Gino"
-  ],
+ "meta": [
   [
    "Client",
    "GBFoods"
@@ -28,6 +24,14 @@
   [
    "Agency",
    "Digiengage"
+  ],
+  [
+   "Role",
+   "Art Direction, Design & Motion"
+  ],
+  [
+   "Year",
+   "2026"
   ]
  ],
  "cover": {
@@ -37,51 +41,79 @@
   "sm": false,
   "alt": "Gino — New Pack"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "gino-newpack",
-     "r": 0.75,
-     "sm": false,
-     "alt": "Gino — New Pack"
-    }
-   ]
+   "type": "image",
+   "key": "gino-newpack-gpc",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "Gino — New Pack"
+  },
+  {
+   "type": "video",
+   "key": "gino-newpack",
+   "r": 0.75,
+   "sm": false,
+   "alt": "Gino — New Pack"
+  },
+  {
+   "type": "image",
+   "key": "gino-newpack-jollof",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "alt": "Gino — New Pack"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
+ "stats": [],
+ "challenge": {
+  "h": "Change the pack, keep the people",
+  "media": {
+   "type": "image",
+   "key": "gino-newpack-paste",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "Gino — New Pack"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "Gino's packs were getting a fresh look. When people know a product by sight, a new pack can feel like a new product.",
+   "So the message had to land in one glance: it looks different, and it's still the Gino you know."
+  ]
+ },
+ "approach": {
+  "h": "Show the swap",
+  "media": {
+   "type": "image",
+   "key": "gino-newpack-po",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "Gino — New Pack"
   },
+  "body": [
+   "No long explanation. The old pack, an arrow, the new pack.",
+   "One layout carries the whole range, and each product keeps its own colour, so the set reads as a family and every flavour is still easy to spot."
+  ]
+ },
+ "pull": "Same great taste. Fresh look.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
+   "h": "The range",
+   "t": "One simple idea, repeated across the flavours.",
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
      "items": [
       {
-       "type": "video",
-       "key": "gino-fortification",
-       "r": 0.7988,
-       "sm": false,
+       "type": "image",
+       "key": "gino-newpack-asun",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
        "alt": "Gino — New Pack"
       },
       {
@@ -94,21 +126,56 @@
       },
       {
        "type": "image",
-       "key": "gino-newpack-asun",
+       "key": "gino-newpack-gpc",
        "r": 0.75,
        "w": 1080,
        "h": 1440,
+       "sm": false,
+       "alt": "Gino — New Pack"
+      },
+      {
+       "type": "image",
+       "key": "gino-newpack-po",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "sm": false,
        "alt": "Gino — New Pack"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "1.4",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
+   "h": "In motion",
+   "t": "The swap works even better when it moves. A second piece carries the fortification message across the full family of packs.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "video",
+       "key": "gino-newpack",
+       "r": 0.75,
+       "sm": false,
+       "alt": "Gino — New Pack"
+      },
+      {
+       "type": "video",
+       "key": "gino-fortification",
+       "r": 0.7988,
+       "sm": false,
+       "alt": "Gino — New Pack"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "80svh"
+    }
+   ]
   }
- ]
+ ],
+ "result": null
 }

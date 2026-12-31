@@ -4,22 +4,30 @@
  "featured": true,
  "title": "Digiengage",
  "subtitle": "",
- "type": "Agency rebrand",
- "label": "",
+ "headline": "Rebranding the agency that was too ambitious to blend in",
  "note": "",
  "skin": {
   "bg": "#13235B",
   "ink": "#FFF4DC",
-  "ac": "#FFCE1F"
+  "ac": "#FFCE1F",
+  "aci": "#13235B"
  },
  "tags": [
   "Identity",
   "Motion"
  ],
- "credits": [
+ "meta": [
   [
-   "Brand",
+   "Client",
    "Digiengage"
+  ],
+  [
+   "Role",
+   "Campaign Creative, Motion & Identity"
+  ],
+  [
+   "Year",
+   "2025 to 2026"
   ]
  ],
  "cover": {
@@ -29,61 +37,71 @@
   "sm": true,
   "alt": "Digiengage"
  },
- "intro": [],
  "hero": [
   {
-   "targets": "99",
-   "tm": "99",
-   "max": "84svh",
-   "items": [
-    {
-     "type": "video",
-     "key": "digiengage-launch",
-     "r": 1.7778,
-     "sm": true,
-     "alt": "Digiengage"
-    }
-   ]
+   "type": "image",
+   "key": "digi-kh1",
+   "r": 0.8,
+   "w": 1280,
+   "h": 1600,
+   "alt": "Digiengage"
+  },
+  {
+   "type": "video",
+   "key": "digiengage-launch",
+   "r": 1.7778,
+   "sm": true,
+   "alt": "Digiengage"
+  },
+  {
+   "type": "image",
+   "key": "dibrief-ig",
+   "r": 0.75,
+   "w": 1080,
+   "h": 1440,
+   "sm": false,
+   "alt": "Digiengage"
   }
  ],
- "sections": [
-  {
-   "id": "brief",
-   "heading": "Brief",
-   "body": [],
-   "rows": []
+ "stats": [],
+ "challenge": {
+  "h": "The agency was bolder than it looked",
+  "media": {
+   "type": "image",
+   "key": "digi-before",
+   "r": 0.8052,
+   "w": 372,
+   "h": 462,
+   "sm": false,
+   "alt": "Digiengage"
   },
-  {
-   "id": "idea",
-   "heading": "Idea",
-   "body": [],
-   "rows": []
+  "body": [
+   "We spend our days telling other people's stories. The rebrand was us telling our own.",
+   "The old look was safe and generic. It didn't have the energy or the personality of the people in the room."
+  ]
+ },
+ "approach": {
+  "h": "Be the orange one",
+  "media": {
+   "type": "video",
+   "key": "digiengage-launch",
+   "r": 1.7778,
+   "sm": true,
+   "alt": "Digiengage"
   },
+  "body": [
+   "Our tagline at the agency is 101% team. Too Ambitious to Blend In is the same belief with its chest out: go the extra effort, on everything.",
+   "So the campaign shows it. One orange suitcase on a belt of white ones. One orange fish swimming through silver. You don't need the line explained once you've seen the picture."
+  ]
+ },
+ "pull": "101% team. 0% blending in.",
+ "parts": [
   {
-   "id": "work",
-   "heading": "Work",
-   "body": [],
+   "h": "The new feed",
+   "t": "Fresher, bolder and much more us. I led the shift in the social look, from flat and polite to yellow, navy and full of character.",
    "rows": [
     {
-     "targets": "3|2.4",
-     "tm": "1.4|1",
-     "max": "80svh",
      "items": [
-      {
-       "type": "video",
-       "key": "dibrief",
-       "r": 1.7778,
-       "sm": true,
-       "alt": "Digiengage"
-      },
-      {
-       "type": "image",
-       "key": "digiengage",
-       "r": 1.3805,
-       "w": 809,
-       "h": 586,
-       "alt": "Digiengage"
-      },
       {
        "type": "image",
        "key": "digi-kh1",
@@ -99,16 +117,93 @@
        "w": 1280,
        "h": 1600,
        "alt": "Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "digi-after",
+       "r": 0.8052,
+       "w": 372,
+       "h": 462,
+       "sm": false,
+       "alt": "Digiengage"
       }
-     ]
+     ],
+     "targets": "99",
+     "tm": "0.7|1.5",
+     "max": "999svh"
     }
    ]
   },
   {
-   "id": "result",
-   "heading": "Result",
-   "body": [],
-   "rows": []
+   "h": "The launch",
+   "t": "For the new website I made the campaign creatives, the launch film, the social videos that built the hype and the grid design.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "video",
+       "key": "digiengage-launch",
+       "r": 1.7778,
+       "sm": true,
+       "alt": "Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
+    }
+   ]
+  },
+  {
+   "h": "Dibrief",
+   "t": "Then the agency started a podcast. I designed the logo, with the Digiengage mark sitting inside a speech bubble, and the motion system around it: the intro, the episode edits, the social cutdowns and the thumbnails.",
+   "rows": [
+    {
+     "items": [
+      {
+       "type": "video",
+       "key": "dibrief-intro",
+       "r": 1.7778,
+       "sm": false,
+       "alt": "Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
+    },
+    {
+     "items": [
+      {
+       "type": "image",
+       "key": "dibrief-ig",
+       "r": 0.75,
+       "w": 1080,
+       "h": 1440,
+       "sm": false,
+       "alt": "Digiengage"
+      },
+      {
+       "type": "image",
+       "key": "dibrief-yt",
+       "r": 1.7778,
+       "w": 1600,
+       "h": 900,
+       "sm": false,
+       "alt": "Digiengage"
+      }
+     ],
+     "targets": "99",
+     "tm": "99",
+     "max": "999svh"
+    }
+   ]
   }
- ]
+ ],
+ "result": {
+  "h": "Now it looks like us",
+  "body": [
+   "A new look, a website with a proper entrance, and a podcast with a voice of its own. All of it standing out on purpose."
+  ]
+ }
 }
