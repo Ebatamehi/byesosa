@@ -89,6 +89,13 @@ def covers(ps, pre, shape):
     return (f'<div class="wwall jrow" data-targets="{shape[0]}" data-tm="{shape[1]}" style="--max:999svh">'
             + ''.join(tile(p, pre) for p in ps) + '</div>')
 
+# Original cover drawings for the About shelf (not copies of the published covers)
+BOOK_ART = [
+    '<svg viewBox="0 0 200 290" aria-hidden="true">' + ''.join(f'<rect x="{18+i*24}" y="{235-h}" width="18" height="{h}" fill="{c}"/>' for i, (h, c) in enumerate([(26,'#f2e8d5'),(44,'#f2e8d5'),(38,'#f2e8d5'),(66,'#c9a24b'),(58,'#f2e8d5'),(92,'#f2e8d5'),(118,'#c9a24b')])) + '<path d="M12 235H188" stroke="#f2e8d5" stroke-width="2"/></svg>',
+    '<svg viewBox="0 0 200 290" fill="none" stroke="#1f3d2e" stroke-width="2" aria-hidden="true">' + ''.join(f'<circle cx="{x}" cy="{y}" r="27"/>' for x, y in [(64,146),(100,146),(136,146),(82,177),(118,177),(64,208),(100,208),(136,208)]) + '<circle cx="100" cy="177" r="5" fill="#6e1f2a" stroke="none"/></svg>',
+    '<svg viewBox="0 0 200 290" fill="none" stroke="#f2e8d5" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M24 226H176" stroke-width="1.5"/><path d="M142 226C142 214 143 206 142 196"/><path d="M142 208C132 208 127 201 127 194C137 194 142 200 142 208ZM142 202C151 202 156 195 156 188C147 188 142 194 142 202Z" fill="#c9a24b" stroke="#c9a24b" stroke-width="1"/></svg>',
+]
+
 def about():
     """/about/ from content/about.json. Every section stays hidden until it has text."""
     a = json.load(open('content/about.json', encoding='utf-8'))
@@ -114,8 +121,8 @@ def about():
             f'<div><h3>{E(x["title"])}</h3><p>{E(x["text"])}</p></div>' for x in a['matters']) + '</div></section>'
     if a.get('away'): m += f'<section class="me-away"><h2 class="big">Away from the desk</h2><p>{E(a["away"])}</p></section>'
     if a['books']:
-        m += '<section class="me-books"><h2 class="big">On the shelf</h2><ul>' + ''.join(
-            f'<li style="--t:{tilt[i % 4]}"><h3>{E(x["title"])}</h3><p>{E(x["author"])}</p></li>' for i, x in enumerate(a['books'])) + '</ul></section>'
+        m += '<section class="me-books"><h2 class="big">On the shelf</h2><ul class="bk-shelf">' + ''.join(
+            f'<li class="bk bk{i+1}"><div class="bk-3d"><div class="bk-spine"><span>{E(x["title"])}</span></div><div class="bk-front">{BOOK_ART[i % 3]}<h3>{E(x["title"])}</h3><p>{E(x["author"])}</p></div><div class="bk-top"></div></div></li>' for i, x in enumerate(a['books'])) + '</ul></section>'
     m += f'<footer class="end me-end"><a class="me-next" href="../index.html#contact"><span class="me-next-t">Contact</span></a></footer>'
     page = open(SHELL, encoding='utf-8').read().replace('../../', '../').replace('{{TITLE}}', 'Esosa').replace('{{BODYSTYLE}}', '')
     page = page.replace('href="../work/index.html"><svg class="hand hand-back', 'href="../index.html"><svg class="hand hand-back').replace('</svg><span>Work</span>', '</svg><span>Home</span>', 1)
